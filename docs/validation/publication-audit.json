@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "files": 1024,
+  "total_bytes": 156049139,
+  "text_files_and_archive_entries_scanned": 1321,
+  "archive_entries": 426,
+  "secret_pattern_findings": [],
+  "files_over_100MiB": [],
+  "largest_files": [
+    {
+      "path": "源码/outputs/lab03/reliability/stage_three_baseline.zip",
+      "bytes": 22318099
+    },
+    {
+      "path": "源码/outputs/lab03/structure/stage_two_baseline.zip",
+      "bytes": 11036484
+    },
+    {
+      "path": "源码/outputs/lab03/llm_readout_training.json",
+      "bytes": 8270887
+    },
+    {
+      "path": "源码/outputs/lab03/reliability/llm_confirmation.json",
+      "bytes": 7414646
+    },
+    {
+      "path": "源码/outputs/lab02/end_to_end/observed_graphs.jsonl",
+      "bytes": 7218405
+    }
+  ],
+  "scope": "high-confidence credential patterns and filenames; no matched content is printed"
+}

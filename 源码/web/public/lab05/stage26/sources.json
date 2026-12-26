@@ -1,0 +1,38 @@
+[
+  {
+    "name": "summary.json",
+    "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/summary.json",
+    "sha256": "9dc7fa04f919ed1ba67c7810c387f536c3933c554945eb7ecf21f43700750aa6",
+    "bytes": 29518
+  },
+  {
+    "name": "execution_summary.json",
+    "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/execution_summary.json",
+    "sha256": "ca5e2d44522982958879b836e25c70b10da1bc7a629725bfb76c6bfa81656df0",
+    "bytes": 19974
+  },
+  {
+    "name": "review_decisions.json",
+    "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/review_decisions.json",
+    "sha256": "d88b4ef24c79e94275e91562fea4a0716b765c6ab27b7732cdc9b748e4bf5937",
+    "bytes": 1612
+  },
+  {
+    "name": "逐条复核60.csv",
+    "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/逐条复核60.csv",
+    "sha256": "2255f694f146d974cf17fc3041452250b56003ea8d4618f70e07862237cfe8b0",
+    "bytes": 134891
+  },
+  {
+    "name": "reviewed60.jsonl",
+    "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/reviewed60.jsonl",
+    "sha256": "0eeaff44336182066abedf9a52f4a7fc3103d8e953b5b1171b95e5fe38517b58",
+    "bytes": 266215
+  },
+  {
+    "name": "delivery_validation.json",
+    "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/delivery_validation.json",
+    "sha256": "d96f3065efe2d448a09dacf8a20fea5173107fd562033a68b917c614253e8a89",
+    "bytes": 64006
+  }
+]

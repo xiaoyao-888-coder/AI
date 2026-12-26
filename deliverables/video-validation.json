@@ -1,0 +1,108 @@
+{
+  "video": "豪萨语RAG_系统运行演示_58秒.mp4",
+  "duration_seconds": 58,
+  "audio_seconds": 58,
+  "video_seconds": 58,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "frames": 1740,
+  "fps": 30,
+  "full_decode_passed": true,
+  "no_sync_marker_in_samples": true,
+  "sha256": "4cc09861c207351a7db6586d2e2869d1b3ed78f9271a055422d4c58074493cbf",
+  "bytes": 7135863,
+  "volume_db": {
+    "mean_volume": -18.2,
+    "max_volume": -1.4
+  },
+  "speech_timing": [
+    {
+      "id": "intro",
+      "start": 0.2,
+      "end": 4.5945833333333335,
+      "source_seconds": 4.397333333333333,
+      "tempo": 1,
+      "slot_end": 6
+    },
+    {
+      "id": "results",
+      "start": 6.2,
+      "end": 11.973895833333334,
+      "source_seconds": 5.783104166666667,
+      "tempo": 1,
+      "slot_end": 14
+    },
+    {
+      "id": "evidence",
+      "start": 14.2,
+      "end": 19.193041666666666,
+      "source_seconds": 4.997520833333334,
+      "tempo": 1,
+      "slot_end": 21
+    },
+    {
+      "id": "answer",
+      "start": 21.2,
+      "end": 25.812791666666666,
+      "source_seconds": 4.615541666666667,
+      "tempo": 1,
+      "slot_end": 27
+    },
+    {
+      "id": "new",
+      "start": 27.2,
+      "end": 31.817520833333333,
+      "source_seconds": 4.6243541666666665,
+      "tempo": 1,
+      "slot_end": 34
+    },
+    {
+      "id": "scores",
+      "start": 34.2,
+      "end": 40.41970833333333,
+      "source_seconds": 6.2216875,
+      "tempo": 1,
+      "slot_end": 42
+    },
+    {
+      "id": "case",
+      "start": 42.2,
+      "end": 50.488729166666666,
+      "source_seconds": 8.295541666666667,
+      "tempo": 1,
+      "slot_end": 52
+    },
+    {
+      "id": "end",
+      "start": 52.2,
+      "end": 55.62008333333333,
+      "source_seconds": 3.4238333333333335,
+      "tempo": 1,
+      "slot_end": 58
+    }
+  ],
+  "visual_review": {
+    "passed": true,
+    "contact_sheet": "final_contact_sheet.jpg",
+    "timestamps": [
+      0.2,
+      9,
+      18,
+      24,
+      30,
+      38,
+      44,
+      50.5,
+      55,
+      57.8
+    ],
+    "checks": [
+      "readable Chinese captions",
+      "results and denominators agree",
+      "no green marker",
+      "final speech ends at 55.6201 seconds"
+    ]
+  }
+}

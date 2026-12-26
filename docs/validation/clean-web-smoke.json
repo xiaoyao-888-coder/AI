@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "source": "standalone publication directory",
+  "base": "http://127.0.0.1:8878",
+  "at": "2026-12-26T02:16:08.723Z",
+  "checks": [
+    "clean package backend health",
+    "Test299 C+ score displayed",
+    "accepted and frozen stage26 scores",
+    "saved refusal case evidence",
+    "all six stage26 source downloads match SHA256",
+    "no browser or HTTP errors"
+  ],
+  "errors": []
+}

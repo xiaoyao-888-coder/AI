@@ -1,0 +1,259 @@
+{
+  "n": 120,
+  "by_arm": {
+    "original": {
+      "n": 60,
+      "input_tokens": 25348,
+      "output_tokens": 3654,
+      "generation_seconds": 543.3115562112071,
+      "parse_states": {
+        "supported_format": 57,
+        "invalid": 2,
+        "insufficient": 1
+      }
+    },
+    "relation": {
+      "n": 60,
+      "input_tokens": 32248,
+      "output_tokens": 3646,
+      "generation_seconds": 544.9188884305768,
+      "parse_states": {
+        "supported_format": 54,
+        "invalid": 5,
+        "insufficient": 1
+      }
+    }
+  },
+  "input_tokens": 57596,
+  "output_tokens": 7300,
+  "generation_seconds": 1088.2304446417838,
+  "hit_token_limits": 0,
+  "evidence_truncations": 0,
+  "same_raw_pairs": 54,
+  "cost_ledger": {
+    "action_wall_seconds": 1225.7653139084578,
+    "recorded_actions": 6,
+    "provider_billed_minutes": null,
+    "provider_cost": null,
+    "scope": "Completed local command wall time only; excludes unclosed hard interruptions; generation time is a subset",
+    "H_auto": null
+  },
+  "actions": [
+    {
+      "started_at": "2026-12-25T10:01:32.930531+00:00",
+      "stage": "inspect",
+      "operator": "Muse",
+      "requested_remaining_minutes": null,
+      "model_directory": "/mnt/workspace/models/gemma-4-E2B-it-4adf1574",
+      "remaining_budget_source": "operator current platform observation; not a billed runtime measurement",
+      "training_requested": false,
+      "H_auto": null,
+      "finished_at": "2026-12-25T10:01:35.061016+00:00",
+      "elapsed_seconds": 2.130508230999112,
+      "returncode": 2
+    },
+    {
+      "started_at": "2026-12-25T10:03:39.739934+00:00",
+      "stage": "inspect",
+      "operator": "Muse",
+      "requested_remaining_minutes": null,
+      "model_directory": "/mnt/workspace/models/gemma-4-E2B-it-4adf1574",
+      "remaining_budget_source": "operator current platform observation; not a billed runtime measurement",
+      "training_requested": false,
+      "H_auto": null,
+      "finished_at": "2026-12-25T10:03:41.119358+00:00",
+      "elapsed_seconds": 1.3794493582099676,
+      "returncode": 0
+    },
+    {
+      "started_at": "2026-12-25T10:04:01.193680+00:00",
+      "stage": "check",
+      "operator": "Muse",
+      "requested_remaining_minutes": null,
+      "model_directory": "/mnt/workspace/models/gemma-4-E2B-it-4adf1574",
+      "remaining_budget_source": "operator current platform observation; not a billed runtime measurement",
+      "training_requested": false,
+      "H_auto": null,
+      "finished_at": "2026-12-25T10:04:07.210147+00:00",
+      "elapsed_seconds": 6.016495123039931,
+      "returncode": 0
+    },
+    {
+      "started_at": "2026-12-25T10:05:51.658022+00:00",
+      "stage": "run",
+      "operator": "Muse",
+      "requested_remaining_minutes": 164.0,
+      "model_directory": "/mnt/workspace/models/gemma-4-E2B-it-4adf1574",
+      "remaining_budget_source": "operator current platform observation; not a billed runtime measurement",
+      "training_requested": false,
+      "H_auto": null,
+      "runtime_receipt": "runtime_inspections/1798193151658014416.json",
+      "model_receipt": "model_checks/1798193151658014416.json",
+      "finished_at": "2026-12-25T10:26:00.809325+00:00",
+      "elapsed_seconds": 1209.1513294889592,
+      "returncode": 0
+    },
+    {
+      "started_at": "2026-12-25T10:28:09.292343+00:00",
+      "stage": "verify-return",
+      "operator": "Muse",
+      "requested_remaining_minutes": null,
+      "model_directory": "/mnt/workspace/models/gemma-4-E2B-it-4adf1574",
+      "remaining_budget_source": "operator current platform observation; not a billed runtime measurement",
+      "training_requested": false,
+      "H_auto": null,
+      "finished_at": "2026-12-25T10:28:16.345282+00:00",
+      "elapsed_seconds": 7.0529585420154035,
+      "returncode": 0
+    },
+    {
+      "started_at": "2026-12-25T10:29:12.588524+00:00",
+      "stage": "export",
+      "operator": "Muse",
+      "requested_remaining_minutes": null,
+      "model_directory": "/mnt/workspace/models/gemma-4-E2B-it-4adf1574",
+      "remaining_budget_source": "operator current platform observation; not a billed runtime measurement",
+      "training_requested": false,
+      "H_auto": null,
+      "finished_at": "2026-12-25T10:29:12.623074+00:00",
+      "elapsed_seconds": 0.034573165234178305,
+      "returncode": 0
+    }
+  ],
+  "environment_logs": {
+    "after.txt": "Name: torch\nVersion: 2.13.0\nSummary: Tensors and Dynamic neural networks in Python with strong GPU acceleration\nHome-page: https://pytorch.org\nAuthor: \nAuthor-email: PyTorch Team <packages@pytorch.org>\nLicense-Expression: Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: cuda-bindings, cuda-toolkit, filelock, fsspec, jinja2, networkx, nvidia-cudnn-cu13, nvidia-cusparselt-cu13, nvidia-nccl-cu13, nvidia-nvshmem-cu13, setuptools, sympy, triton, typing-extensions\nRequired-by: accelerate, bitsandbytes, causal_conv1d, compressed-tensors, deepspeed, emerging-optimizers, fast_hadamard_transform, flash_attn, flashinfer-python, humming-kernels, hyper-connections, liger_kernel, local-attention, megatron-core, ms-opencompass, ms-vlmeval, nvdlfw_inspect, openai-whisper, optimum, peft, phaseaug, ptflops, pytorch-wavelets, quack-kernels, rotary-embedding-torch, sentence-transformers, speechbrain, thop, tilelang, timm, tokenspeed-mla, torch-einops-utils, torch_c_dlpack_ext, torchmetrics, torchvision, transformer_engine_torch, vllm, xgrammar\n---\nName: transformers\nVersion: 5.10.4\nSummary: Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.\nHome-page: https://github.com/huggingface/transformers\nAuthor: The Hugging Face team (past and future) with the help of all our contributors (https://github.com/huggingface/transformers/graphs/contributors)\nAuthor-email: transformers@huggingface.co\nLicense: Apache 2.0 License\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: huggingface-hub, numpy, packaging, pyyaml, regex, safetensors, tokenizers, tqdm, typer\nRequired-by: compressed-tensors, evalscope, flash-linear-attention, funasr, mcore_bridge, ms-opencompass, ms-vlmeval, ms_swift, optimum, peft, sentence-transformers, transformers-stream-generator, trl, vllm, xgrammar\n---\nName: peft\nVersion: 0.19.1\nSummary: Parameter-Efficient Fine-Tuning (PEFT)\nHome-page: https://github.com/huggingface/peft\nAuthor: The HuggingFace team\nAuthor-email: benjamin@huggingface.co\nLicense: Apache\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: accelerate, huggingface_hub, numpy, packaging, psutil, pyyaml, safetensors, torch, tqdm, transformers\nRequired-by: mcore_bridge, ms_swift\n---\nName: accelerate\nVersion: 1.14.0\nSummary: Accelerate\nHome-page: https://github.com/huggingface/accelerate\nAuthor: The Hugging Face team\nAuthor-email: transformers@huggingface.co\nLicense: Apache\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: huggingface_hub, numpy, packaging, psutil, pyyaml, safetensors, torch\nRequired-by: ms-opencompass, ms-vlmeval, ms_swift, peft, trl\n---\nName: bitsandbytes\nVersion: 0.49.2\nSummary: k-bit optimizers and matrix multiplication routines.\nHome-page: https://github.com/bitsandbytes-foundation/bitsandbytes\nAuthor: \nAuthor-email: Tim Dettmers <dettmers@cs.washington.edu>\nLicense-Expression: MIT\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: numpy, packaging, torch\nRequired-by: \n---\nName: tokenizers\nVersion: 0.22.2\nSummary: \nHome-page: https://github.com/huggingface/tokenizers\nAuthor: \nAuthor-email: Nicolas Patry <patry.nicolas@protonmail.com>, Anthony Moi <anthony@huggingface.co>\nLicense: \nLocation: /usr/local/lib/python3.12/site-packages\nRequires: huggingface-hub\nRequired-by: litellm, ms-opencompass, sentence-transformers, transformers, vllm\n---\nName: safetensors\nVersion: 0.8.0\nSummary: \nHome-page: https://github.com/huggingface/safetensors\nAuthor: \nAuthor-email: Nicolas Patry <patry.nicolas@protonmail.com>, Luc Georges <luc@huggingface.co>, Daniël De Kok <daniel.dekok@huggingface.co>\nLicense: \nLocation: /usr/local/lib/python3.12/site-packages\nRequires: \nRequired-by: accelerate, diffusers, funasr, humming-kernels, mcore_bridge, ms_swift, peft, timm, transformers, vllm\n",
+    "before.txt": "Name: torch\nVersion: 2.13.0\nSummary: Tensors and Dynamic neural networks in Python with strong GPU acceleration\nHome-page: https://pytorch.org\nAuthor: \nAuthor-email: PyTorch Team <packages@pytorch.org>\nLicense-Expression: Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: cuda-bindings, cuda-toolkit, filelock, fsspec, jinja2, networkx, nvidia-cudnn-cu13, nvidia-cusparselt-cu13, nvidia-nccl-cu13, nvidia-nvshmem-cu13, setuptools, sympy, triton, typing-extensions\nRequired-by: accelerate, bitsandbytes, causal_conv1d, compressed-tensors, deepspeed, emerging-optimizers, fast_hadamard_transform, flash_attn, flashinfer-python, humming-kernels, hyper-connections, liger_kernel, local-attention, megatron-core, ms-opencompass, ms-vlmeval, nvdlfw_inspect, openai-whisper, optimum, peft, phaseaug, ptflops, pytorch-wavelets, quack-kernels, rotary-embedding-torch, sentence-transformers, speechbrain, thop, tilelang, timm, tokenspeed-mla, torch-einops-utils, torch_c_dlpack_ext, torchmetrics, torchvision, transformer_engine_torch, vllm, xgrammar\n---\nName: transformers\nVersion: 5.16.1\nSummary: Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.\nHome-page: https://github.com/huggingface/transformers\nAuthor: The Hugging Face team (past and future) with the help of all our contributors (https://github.com/huggingface/transformers/graphs/contributors)\nAuthor-email: transformers@huggingface.co\nLicense: Apache 2.0 License\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: huggingface-hub, numpy, packaging, pyyaml, regex, safetensors, tokenizers, tqdm, typer\nRequired-by: compressed-tensors, evalscope, flash-linear-attention, funasr, mcore_bridge, ms-opencompass, ms-vlmeval, ms_swift, optimum, peft, sentence-transformers, transformers-stream-generator, trl, vllm, xgrammar\n---\nName: peft\nVersion: 0.20.0\nSummary: Parameter-Efficient Fine-Tuning (PEFT)\nHome-page: https://github.com/huggingface/peft\nAuthor: The HuggingFace team\nAuthor-email: benjamin@huggingface.co\nLicense: Apache\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: accelerate, huggingface-hub, numpy, packaging, psutil, pyyaml, safetensors, torch, tqdm, transformers\nRequired-by: mcore_bridge, ms_swift\n---\nName: accelerate\nVersion: 1.14.0\nSummary: Accelerate\nHome-page: https://github.com/huggingface/accelerate\nAuthor: The Hugging Face team\nAuthor-email: transformers@huggingface.co\nLicense: Apache\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: huggingface_hub, numpy, packaging, psutil, pyyaml, safetensors, torch\nRequired-by: ms-opencompass, ms-vlmeval, ms_swift, peft, trl\n---\nName: bitsandbytes\nVersion: 0.50.2\nSummary: k-bit optimizers and matrix multiplication routines.\nHome-page: https://github.com/bitsandbytes-foundation/bitsandbytes\nAuthor: \nAuthor-email: Tim Dettmers <dettmers@cs.washington.edu>\nLicense-Expression: MIT\nLocation: /usr/local/lib/python3.12/site-packages\nRequires: numpy, packaging, torch\nRequired-by: \n---\nName: tokenizers\nVersion: 0.23.1\nSummary: \nHome-page: https://github.com/huggingface/tokenizers\nAuthor: \nAuthor-email: Nicolas Patry <patry.nicolas@protonmail.com>, Anthony Moi <anthony@huggingface.co>\nLicense: \nLocation: /usr/local/lib/python3.12/site-packages\nRequires: huggingface-hub\nRequired-by: litellm, ms-opencompass, sentence-transformers, transformers, vllm\n---\nName: safetensors\nVersion: 0.8.0\nSummary: \nHome-page: https://github.com/huggingface/safetensors\nAuthor: \nAuthor-email: Nicolas Patry <patry.nicolas@protonmail.com>, Luc Georges <luc@huggingface.co>, Daniël De Kok <daniel.dekok@huggingface.co>\nLicense: \nLocation: /usr/local/lib/python3.12/site-packages\nRequires: \nRequired-by: accelerate, diffusers, funasr, humming-kernels, mcore_bridge, ms_swift, peft, timm, transformers, vllm\n",
+    "install.log": "Looking in indexes: https://mirrors.cloud.aliyuncs.com/pypi/simple\nCollecting transformers==5.10.4\n  Downloading transformers-5.10.4-py3-none-any.whl (11.0 MB)\n     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 63.8 MB/s  0:00:00\nCollecting peft==0.19.1\n  Downloading peft-0.19.1-py3-none-any.whl (680 kB)\n     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 680.7/680.7 kB 59.2 MB/s  0:00:00\nCollecting bitsandbytes==0.49.2\n  Downloading bitsandbytes-0.49.2-py3-none-manylinux_2_24_x86_64.whl (60.7 MB)\n     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.7/60.7 MB 162.7 MB/s  0:00:00\nCollecting tokenizers==0.22.2\n  Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)\n     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 189.4 MB/s  0:00:00\nInstalling collected packages: transformers, tokenizers, peft, bitsandbytes\n  Attempting uninstall: transformers\n    Found existing installation: transformers 5.16.1\n    Uninstalling transformers-5.16.1:\n      Successfully uninstalled transformers-5.16.1\n  Attempting uninstall: tokenizers\n    Found existing installation: tokenizers 0.23.1\n    Uninstalling tokenizers-0.23.1:\n      Successfully uninstalled tokenizers-0.23.1\n  Attempting uninstall: peft\n    Found existing installation: peft 0.20.0\n    Uninstalling peft-0.20.0:\n      Successfully uninstalled peft-0.20.0\n  Attempting uninstall: bitsandbytes\n    Found existing installation: bitsandbytes 0.50.2\n    Uninstalling bitsandbytes-0.50.2:\n      Successfully uninstalled bitsandbytes-0.50.2\n\nSuccessfully installed bitsandbytes-0.49.2 peft-0.19.1 tokenizers-0.22.2 transformers-5.10.4\nWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\n\n[notice] A new release of pip is available: 26.2.1 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\n",
+    "pip_check_after.txt": "ms-agent 1.6.0 requires edge-tts, which is not installed.\nms-agent 1.6.0 requires faiss-cpu, which is not installed.\nms-agent 1.6.0 requires moviepy, which is not installed.\nmcp-types 2.1.1 has requirement pydantic>=2.12.0, but you have pydantic 2.11.10.\nprometheus-fastapi-instrumentator 8.1.0 has requirement starlette<2.0.0,>=1.0.0, but you have starlette 0.52.1.\nmcp 2.1.1 has requirement pydantic>=2.12.0, but you have pydantic 2.11.10.\nms-opencompass 0.1.6 has requirement numpy<2.0.0,>=1.23.4, but you have numpy 2.5.2.\nnumba 0.65.0 has requirement numpy<2.5,>=1.22, but you have numpy 2.5.2.\nmistral-common 1.11.7 has requirement numpy<2.4,>=1.25; python_version <= \"3.12\", but you have numpy 2.5.2.\nvllm 0.27.1 has requirement pydantic>=2.12.0, but you have pydantic 2.11.10.\nvllm 0.27.1 has requirement setuptools<81.0.0,>=77.0.3; python_version > \"3.11\", but you have setuptools 84.0.0.\nvllm 0.27.1 has requirement starlette>=1.0.1, but you have starlette 0.52.1.\ndecord 0.6.0 is not supported on this platform\n"
+  },
+  "runtime": {
+    "checked_at": "2026-12-25T10:05:57.071499+00:00",
+    "python": "3.12.13",
+    "executable": "/usr/local/bin/python",
+    "platform": "Linux-5.10.134-19.3.2.al8.x86_64-x86_64-with-glibc2.35",
+    "versions": {
+      "torch": "2.13.0",
+      "transformers": "5.10.4",
+      "peft": "0.19.1",
+      "accelerate": "1.14.0",
+      "bitsandbytes": "0.49.2",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.8.0"
+    },
+    "free_disk_gib": 980902.447265625,
+    "model_dir": "/mnt/workspace/models/gemma-4-E2B-it-4adf1574",
+    "gpu_generation_executed": false,
+    "H_auto": null,
+    "torch_runtime": "2.13.0+cu130",
+    "cuda": "13.0",
+    "cuda_available": true,
+    "gpu": "NVIDIA A10",
+    "total_gpu_gib": 22.30126953125,
+    "free_gpu_gib": 22.0731201171875,
+    "cuda_device_count": 1,
+    "nvidia_smi": {
+      "returncode": 0,
+      "stdout": "NVIDIA A10, 580.178.04, 23028 MiB, 22603 MiB\n",
+      "stderr": ""
+    },
+    "model_file_sizes": [
+      {
+        "file": "model.safetensors",
+        "exists": true,
+        "size_matches": true
+      },
+      {
+        "file": "tokenizer.json",
+        "exists": true,
+        "size_matches": true
+      },
+      {
+        "file": "config.json",
+        "exists": true,
+        "size_matches": true
+      },
+      {
+        "file": "generation_config.json",
+        "exists": true,
+        "size_matches": true
+      },
+      {
+        "file": "tokenizer_config.json",
+        "exists": true,
+        "size_matches": true
+      },
+      {
+        "file": "chat_template.jinja",
+        "exists": true,
+        "size_matches": true
+      },
+      {
+        "file": "processor_config.json",
+        "exists": true,
+        "size_matches": true
+      }
+    ],
+    "runtime_lock_mismatches": [],
+    "runtime_matches": true
+  },
+  "audit": {
+    "integrity_status": "passed",
+    "sidecar_checked": false,
+    "return_zip_sha256": "db130f12845f3bbb4218e2c3d0544dada0933fd94b0edc7abf4acaff5bbf579d",
+    "sealed_bundle_sha256": "8ead9eb2eb88b1a8644faaa0a197e1d3325e57a51c63c046fd563714d45e39b0",
+    "return_files_verified": 423,
+    "recomputed_with_trusted_local_code": true,
+    "returned_code_executed": false,
+    "derived_files_missing_or_stale": [],
+    "runtime_receipts": {
+      "matching_runtime_receipt": true,
+      "matching_model_receipt": true,
+      "matching_adapter_load_receipt": true,
+      "provider_attestation": false,
+      "scope": "Returned receipts checked against local locks; not independent proof of GPU execution"
+    },
+    "evaluation": {
+      "expected_generations": 120,
+      "complete": true,
+      "terminal_generations": 120,
+      "successful_generations": 120,
+      "all_generations_succeeded": true,
+      "execution_failures": 0,
+      "execution_states": {
+        "ok": 120
+      },
+      "parse_states": {
+        "original": {
+          "supported_format": 57,
+          "invalid": 2,
+          "insufficient": 1
+        },
+        "relation": {
+          "supported_format": 54,
+          "invalid": 5,
+          "insufficient": 1
+        }
+      },
+      "semantic_factual_accuracy": null,
+      "factual_improvement_established": false,
+      "new_training": false,
+      "independent_test": false,
+      "hausa_final_answer_evaluated": false,
+      "H_auto": null
+    },
+    "local_check": {
+      "cases": 60,
+      "questions": 30,
+      "prompts": 120,
+      "min_tokens": 408,
+      "max_tokens": 558,
+      "input_tokens": 57596,
+      "truncations": 0,
+      "generation_executed": false,
+      "H_auto": null
+    },
+    "semantic_accuracy": null,
+    "semantic_improvement_established": false,
+    "H_auto": null
+  }
+}

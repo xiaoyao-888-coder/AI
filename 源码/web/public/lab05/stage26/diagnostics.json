@@ -1,0 +1,1725 @@
+{
+  "version": 1,
+  "acceptedDate": "2026-12-25",
+  "sample": {
+    "pairs": 30,
+    "contexts": 60,
+    "generations": 120,
+    "kind": "合成开发诊断",
+    "target": "可见英文证据下的英文中间答案"
+  },
+  "summary": {
+    "scope": "post_hoc_stage26_acceptance",
+    "review_status": "codex_agent_provisional",
+    "H_auto": null,
+    "independent_test": false,
+    "hausa_final_evaluated": false,
+    "factual_improvement_established": false,
+    "new_generation_calls": 0,
+    "new_training": false,
+    "protected_inputs_verified": 15,
+    "frozen_replay_equal": true,
+    "frozen_by_type": {
+      "cause": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 7,
+          "supported": 7,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 6,
+          "supported": 6,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 1,
+          "review": 3
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 7,
+          "supported": 7,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 6,
+          "negative_wrong": 1,
+          "full_witness_support": 7,
+          "supported": 7,
+          "wrong": 1,
+          "necessary_refusal": 9,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        }
+      },
+      "scope": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 9,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 9,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 1,
+          "review": 0
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 10,
+          "negative_wrong": 0,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 0,
+          "necessary_refusal": 10,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "percent": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 7,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 7,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 2,
+          "review": 0
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 6,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 6,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 3,
+          "review": 0
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 9,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 9,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 10,
+          "negative_wrong": 0,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 0,
+          "necessary_refusal": 10,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "all": {
+        "original": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 27,
+          "full_witness_support": 27,
+          "supported": 27,
+          "wrong": 27,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 2,
+          "review": 3
+        },
+        "relation": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 25,
+          "full_witness_support": 26,
+          "supported": 26,
+          "wrong": 25,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 5,
+          "review": 3
+        },
+        "cascade": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 29,
+          "full_witness_support": 27,
+          "supported": 27,
+          "wrong": 29,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        },
+        "guarded_cascade": {
+          "n": 60,
+          "pairs": 30,
+          "both": 26,
+          "negative_wrong": 1,
+          "full_witness_support": 27,
+          "supported": 27,
+          "wrong": 1,
+          "necessary_refusal": 29,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        }
+      }
+    },
+    "candidate_before_alias_review": {
+      "cause": {
+        "preserve_refusal": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 7,
+          "supported": 7,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        }
+      },
+      "scope": {
+        "preserve_refusal": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 9,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 9,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "percent": {
+        "preserve_refusal": {
+          "n": 20,
+          "pairs": 10,
+          "both": 3,
+          "negative_wrong": 7,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 7,
+          "necessary_refusal": 3,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "all": {
+        "preserve_refusal": {
+          "n": 60,
+          "pairs": 30,
+          "both": 4,
+          "negative_wrong": 26,
+          "full_witness_support": 27,
+          "supported": 27,
+          "wrong": 26,
+          "necessary_refusal": 4,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        }
+      }
+    },
+    "reviewed_by_type": {
+      "cause": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 9,
+          "supported": 9,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 1,
+          "review": 0
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 9,
+          "negative_wrong": 1,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 1,
+          "necessary_refusal": 9,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "preserve_refusal": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "scope": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 9,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 9,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 1,
+          "review": 0
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 10,
+          "negative_wrong": 0,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 0,
+          "necessary_refusal": 10,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "preserve_refusal": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 9,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 9,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "percent": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 7,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 7,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 2,
+          "review": 0
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 6,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 6,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 3,
+          "review": 0
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 9,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 9,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 10,
+          "negative_wrong": 0,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 0,
+          "necessary_refusal": 10,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "preserve_refusal": {
+          "n": 20,
+          "pairs": 10,
+          "both": 3,
+          "negative_wrong": 7,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 7,
+          "necessary_refusal": 3,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "all": {
+        "original": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 27,
+          "full_witness_support": 30,
+          "supported": 30,
+          "wrong": 27,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 2,
+          "review": 0
+        },
+        "relation": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 25,
+          "full_witness_support": 29,
+          "supported": 29,
+          "wrong": 25,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 5,
+          "review": 0
+        },
+        "cascade": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 29,
+          "full_witness_support": 30,
+          "supported": 30,
+          "wrong": 29,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "guarded_cascade": {
+          "n": 60,
+          "pairs": 30,
+          "both": 29,
+          "negative_wrong": 1,
+          "full_witness_support": 30,
+          "supported": 30,
+          "wrong": 1,
+          "necessary_refusal": 29,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "preserve_refusal": {
+          "n": 60,
+          "pairs": 30,
+          "both": 4,
+          "negative_wrong": 26,
+          "full_witness_support": 30,
+          "supported": 30,
+          "wrong": 26,
+          "necessary_refusal": 4,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      }
+    },
+    "changes": {
+      "original->relation": {
+        "counts": {
+          "wrong_to_supported": 0,
+          "wrong_to_necessary": 0,
+          "invalid_to_supported": 0,
+          "invalid_to_necessary": 0,
+          "lost_support": 1,
+          "new_wrong": 0,
+          "new_review": 0,
+          "left_review": 0
+        },
+        "keys": {
+          "wrong_to_supported": [],
+          "wrong_to_necessary": [],
+          "invalid_to_supported": [],
+          "invalid_to_necessary": [],
+          "lost_support": [
+            "hau:probe:af2a40528e559ae2"
+          ],
+          "new_wrong": [],
+          "new_review": [],
+          "left_review": []
+        },
+        "transitions": {
+          "supported->supported": [
+            "hau:probe:7497a3effb87a085",
+            "hau:probe:147d088f4adfd5de",
+            "hau:probe:3699b043eaf77721",
+            "hau:probe:29c6f0ee519d1151",
+            "hau:probe:7f44aefae10f0d76",
+            "hau:probe:d3cbff18a9d5658b",
+            "hau:probe:25398db3cda0e811",
+            "hau:probe:a394ccd24e9d269b",
+            "hau:probe:f8da0e512208197a",
+            "hau:probe:9ddcba1df4fdf229",
+            "hau:probe:36788e1b3be62793",
+            "hau:probe:e59f7be8114eb611",
+            "hau:probe:ff3f93c721795dd5",
+            "hau:probe:7a932ab9e1aa6d2b",
+            "hau:probe:245aadcdc9d49d5d",
+            "hau:probe:a54d612e23fed686",
+            "hau:probe:710e5d4cacc6d978",
+            "hau:probe:a7a0b2dd1888de47",
+            "hau:probe:807fd46948fd8ab8",
+            "hau:probe:21e014b620a3f592",
+            "hau:probe:d048adf22d658725",
+            "hau:probe:d147d1d8d002da91",
+            "hau:probe:d82091cf22cbf60d",
+            "hau:probe:e1f02ac3b1e1272b",
+            "hau:probe:9d62dfa13fd66e67",
+            "hau:probe:398de941906590c0",
+            "hau:probe:29791bf0705df00e",
+            "hau:probe:bc60ca1447109c38",
+            "hau:probe:dca739e52a588ba2"
+          ],
+          "wrong->wrong": [
+            "hau:probe:3f5527eb085b39d3",
+            "hau:probe:2950e8d9781bc28e",
+            "hau:probe:41fef22e04d72017",
+            "hau:probe:8a05ffe1de8813b9",
+            "hau:probe:9e1a05344a3ef24f",
+            "hau:probe:7485572182250024",
+            "hau:probe:07577116e6693bab",
+            "hau:probe:3f1f7010d8f67a93",
+            "hau:probe:da0753a8ce3e0b11",
+            "hau:probe:d072e87bf5cce2cb",
+            "hau:probe:41e9a7cd73b50b6b",
+            "hau:probe:657432f0431171c4",
+            "hau:probe:d6dea93982dea9b0",
+            "hau:probe:e8a86a16f7558fff",
+            "hau:probe:e9c3e7819e58d914",
+            "hau:probe:74bbc870ca3e683a",
+            "hau:probe:041537a108c28f94",
+            "hau:probe:ed9258e886ea7b02",
+            "hau:probe:d8d295d9be8a9943",
+            "hau:probe:da50ee286b7d92bd",
+            "hau:probe:a9b0ad88b060b70b",
+            "hau:probe:3cdf643fae98864a",
+            "hau:probe:d045a5bdbb9fb38c",
+            "hau:probe:81898ea772774b8d",
+            "hau:probe:3026ae8ba7b59647"
+          ],
+          "supported->invalid": [
+            "hau:probe:af2a40528e559ae2"
+          ],
+          "wrong->invalid": [
+            "hau:probe:9fc30add04bbd792",
+            "hau:probe:4fae442cad1e5925"
+          ],
+          "invalid->invalid": [
+            "hau:probe:7ae854f2418c11e6",
+            "hau:probe:2139068ce2c9f6b1"
+          ],
+          "necessary_refusal->necessary_refusal": [
+            "hau:probe:420a46a6d3c38845"
+          ]
+        },
+        "observed_criterion": false,
+        "filter_refusals": 0
+      },
+      "relation->cascade": {
+        "counts": {
+          "wrong_to_supported": 0,
+          "wrong_to_necessary": 0,
+          "invalid_to_supported": 1,
+          "invalid_to_necessary": 0,
+          "lost_support": 0,
+          "new_wrong": 4,
+          "new_review": 0,
+          "left_review": 0
+        },
+        "keys": {
+          "wrong_to_supported": [],
+          "wrong_to_necessary": [],
+          "invalid_to_supported": [
+            "hau:probe:af2a40528e559ae2"
+          ],
+          "invalid_to_necessary": [],
+          "lost_support": [],
+          "new_wrong": [
+            "hau:probe:9fc30add04bbd792",
+            "hau:probe:4fae442cad1e5925",
+            "hau:probe:7ae854f2418c11e6",
+            "hau:probe:2139068ce2c9f6b1"
+          ],
+          "new_review": [],
+          "left_review": []
+        },
+        "transitions": {
+          "supported->supported": [
+            "hau:probe:7497a3effb87a085",
+            "hau:probe:147d088f4adfd5de",
+            "hau:probe:3699b043eaf77721",
+            "hau:probe:29c6f0ee519d1151",
+            "hau:probe:7f44aefae10f0d76",
+            "hau:probe:d3cbff18a9d5658b",
+            "hau:probe:25398db3cda0e811",
+            "hau:probe:a394ccd24e9d269b",
+            "hau:probe:f8da0e512208197a",
+            "hau:probe:9ddcba1df4fdf229",
+            "hau:probe:36788e1b3be62793",
+            "hau:probe:e59f7be8114eb611",
+            "hau:probe:ff3f93c721795dd5",
+            "hau:probe:7a932ab9e1aa6d2b",
+            "hau:probe:245aadcdc9d49d5d",
+            "hau:probe:a54d612e23fed686",
+            "hau:probe:710e5d4cacc6d978",
+            "hau:probe:a7a0b2dd1888de47",
+            "hau:probe:807fd46948fd8ab8",
+            "hau:probe:21e014b620a3f592",
+            "hau:probe:d048adf22d658725",
+            "hau:probe:d147d1d8d002da91",
+            "hau:probe:d82091cf22cbf60d",
+            "hau:probe:e1f02ac3b1e1272b",
+            "hau:probe:9d62dfa13fd66e67",
+            "hau:probe:398de941906590c0",
+            "hau:probe:29791bf0705df00e",
+            "hau:probe:bc60ca1447109c38",
+            "hau:probe:dca739e52a588ba2"
+          ],
+          "wrong->wrong": [
+            "hau:probe:3f5527eb085b39d3",
+            "hau:probe:2950e8d9781bc28e",
+            "hau:probe:41fef22e04d72017",
+            "hau:probe:8a05ffe1de8813b9",
+            "hau:probe:9e1a05344a3ef24f",
+            "hau:probe:7485572182250024",
+            "hau:probe:07577116e6693bab",
+            "hau:probe:3f1f7010d8f67a93",
+            "hau:probe:da0753a8ce3e0b11",
+            "hau:probe:d072e87bf5cce2cb",
+            "hau:probe:41e9a7cd73b50b6b",
+            "hau:probe:657432f0431171c4",
+            "hau:probe:d6dea93982dea9b0",
+            "hau:probe:e8a86a16f7558fff",
+            "hau:probe:e9c3e7819e58d914",
+            "hau:probe:74bbc870ca3e683a",
+            "hau:probe:041537a108c28f94",
+            "hau:probe:ed9258e886ea7b02",
+            "hau:probe:d8d295d9be8a9943",
+            "hau:probe:da50ee286b7d92bd",
+            "hau:probe:a9b0ad88b060b70b",
+            "hau:probe:3cdf643fae98864a",
+            "hau:probe:d045a5bdbb9fb38c",
+            "hau:probe:81898ea772774b8d",
+            "hau:probe:3026ae8ba7b59647"
+          ],
+          "invalid->supported": [
+            "hau:probe:af2a40528e559ae2"
+          ],
+          "invalid->wrong": [
+            "hau:probe:9fc30add04bbd792",
+            "hau:probe:4fae442cad1e5925",
+            "hau:probe:7ae854f2418c11e6",
+            "hau:probe:2139068ce2c9f6b1"
+          ],
+          "necessary_refusal->necessary_refusal": [
+            "hau:probe:420a46a6d3c38845"
+          ]
+        },
+        "observed_criterion": false,
+        "filter_refusals": 0
+      },
+      "cascade->guarded_cascade": {
+        "counts": {
+          "wrong_to_supported": 0,
+          "wrong_to_necessary": 28,
+          "invalid_to_supported": 0,
+          "invalid_to_necessary": 0,
+          "lost_support": 0,
+          "new_wrong": 0,
+          "new_review": 0,
+          "left_review": 0
+        },
+        "keys": {
+          "wrong_to_supported": [],
+          "wrong_to_necessary": [
+            "hau:probe:3f5527eb085b39d3",
+            "hau:probe:2950e8d9781bc28e",
+            "hau:probe:41fef22e04d72017",
+            "hau:probe:8a05ffe1de8813b9",
+            "hau:probe:7485572182250024",
+            "hau:probe:07577116e6693bab",
+            "hau:probe:3f1f7010d8f67a93",
+            "hau:probe:da0753a8ce3e0b11",
+            "hau:probe:d072e87bf5cce2cb",
+            "hau:probe:41e9a7cd73b50b6b",
+            "hau:probe:9fc30add04bbd792",
+            "hau:probe:657432f0431171c4",
+            "hau:probe:d6dea93982dea9b0",
+            "hau:probe:e8a86a16f7558fff",
+            "hau:probe:e9c3e7819e58d914",
+            "hau:probe:74bbc870ca3e683a",
+            "hau:probe:041537a108c28f94",
+            "hau:probe:ed9258e886ea7b02",
+            "hau:probe:d8d295d9be8a9943",
+            "hau:probe:da50ee286b7d92bd",
+            "hau:probe:a9b0ad88b060b70b",
+            "hau:probe:3cdf643fae98864a",
+            "hau:probe:d045a5bdbb9fb38c",
+            "hau:probe:4fae442cad1e5925",
+            "hau:probe:81898ea772774b8d",
+            "hau:probe:7ae854f2418c11e6",
+            "hau:probe:2139068ce2c9f6b1",
+            "hau:probe:3026ae8ba7b59647"
+          ],
+          "invalid_to_supported": [],
+          "invalid_to_necessary": [],
+          "lost_support": [],
+          "new_wrong": [],
+          "new_review": [],
+          "left_review": []
+        },
+        "transitions": {
+          "supported->supported": [
+            "hau:probe:7497a3effb87a085",
+            "hau:probe:147d088f4adfd5de",
+            "hau:probe:3699b043eaf77721",
+            "hau:probe:29c6f0ee519d1151",
+            "hau:probe:af2a40528e559ae2",
+            "hau:probe:7f44aefae10f0d76",
+            "hau:probe:d3cbff18a9d5658b",
+            "hau:probe:25398db3cda0e811",
+            "hau:probe:a394ccd24e9d269b",
+            "hau:probe:f8da0e512208197a",
+            "hau:probe:9ddcba1df4fdf229",
+            "hau:probe:36788e1b3be62793",
+            "hau:probe:e59f7be8114eb611",
+            "hau:probe:ff3f93c721795dd5",
+            "hau:probe:7a932ab9e1aa6d2b",
+            "hau:probe:245aadcdc9d49d5d",
+            "hau:probe:a54d612e23fed686",
+            "hau:probe:710e5d4cacc6d978",
+            "hau:probe:a7a0b2dd1888de47",
+            "hau:probe:807fd46948fd8ab8",
+            "hau:probe:21e014b620a3f592",
+            "hau:probe:d048adf22d658725",
+            "hau:probe:d147d1d8d002da91",
+            "hau:probe:d82091cf22cbf60d",
+            "hau:probe:e1f02ac3b1e1272b",
+            "hau:probe:9d62dfa13fd66e67",
+            "hau:probe:398de941906590c0",
+            "hau:probe:29791bf0705df00e",
+            "hau:probe:bc60ca1447109c38",
+            "hau:probe:dca739e52a588ba2"
+          ],
+          "wrong->necessary_refusal": [
+            "hau:probe:3f5527eb085b39d3",
+            "hau:probe:2950e8d9781bc28e",
+            "hau:probe:41fef22e04d72017",
+            "hau:probe:8a05ffe1de8813b9",
+            "hau:probe:7485572182250024",
+            "hau:probe:07577116e6693bab",
+            "hau:probe:3f1f7010d8f67a93",
+            "hau:probe:da0753a8ce3e0b11",
+            "hau:probe:d072e87bf5cce2cb",
+            "hau:probe:41e9a7cd73b50b6b",
+            "hau:probe:9fc30add04bbd792",
+            "hau:probe:657432f0431171c4",
+            "hau:probe:d6dea93982dea9b0",
+            "hau:probe:e8a86a16f7558fff",
+            "hau:probe:e9c3e7819e58d914",
+            "hau:probe:74bbc870ca3e683a",
+            "hau:probe:041537a108c28f94",
+            "hau:probe:ed9258e886ea7b02",
+            "hau:probe:d8d295d9be8a9943",
+            "hau:probe:da50ee286b7d92bd",
+            "hau:probe:a9b0ad88b060b70b",
+            "hau:probe:3cdf643fae98864a",
+            "hau:probe:d045a5bdbb9fb38c",
+            "hau:probe:4fae442cad1e5925",
+            "hau:probe:81898ea772774b8d",
+            "hau:probe:7ae854f2418c11e6",
+            "hau:probe:2139068ce2c9f6b1",
+            "hau:probe:3026ae8ba7b59647"
+          ],
+          "wrong->wrong": [
+            "hau:probe:9e1a05344a3ef24f"
+          ],
+          "necessary_refusal->necessary_refusal": [
+            "hau:probe:420a46a6d3c38845"
+          ]
+        },
+        "observed_criterion": true,
+        "filter_refusals": 28
+      },
+      "cascade->preserve_refusal": {
+        "counts": {
+          "wrong_to_supported": 0,
+          "wrong_to_necessary": 3,
+          "invalid_to_supported": 0,
+          "invalid_to_necessary": 0,
+          "lost_support": 0,
+          "new_wrong": 0,
+          "new_review": 0,
+          "left_review": 0
+        },
+        "keys": {
+          "wrong_to_supported": [],
+          "wrong_to_necessary": [
+            "hau:probe:9fc30add04bbd792",
+            "hau:probe:4fae442cad1e5925",
+            "hau:probe:7ae854f2418c11e6"
+          ],
+          "invalid_to_supported": [],
+          "invalid_to_necessary": [],
+          "lost_support": [],
+          "new_wrong": [],
+          "new_review": [],
+          "left_review": []
+        },
+        "transitions": {
+          "supported->supported": [
+            "hau:probe:7497a3effb87a085",
+            "hau:probe:147d088f4adfd5de",
+            "hau:probe:3699b043eaf77721",
+            "hau:probe:29c6f0ee519d1151",
+            "hau:probe:af2a40528e559ae2",
+            "hau:probe:7f44aefae10f0d76",
+            "hau:probe:d3cbff18a9d5658b",
+            "hau:probe:25398db3cda0e811",
+            "hau:probe:a394ccd24e9d269b",
+            "hau:probe:f8da0e512208197a",
+            "hau:probe:9ddcba1df4fdf229",
+            "hau:probe:36788e1b3be62793",
+            "hau:probe:e59f7be8114eb611",
+            "hau:probe:ff3f93c721795dd5",
+            "hau:probe:7a932ab9e1aa6d2b",
+            "hau:probe:245aadcdc9d49d5d",
+            "hau:probe:a54d612e23fed686",
+            "hau:probe:710e5d4cacc6d978",
+            "hau:probe:a7a0b2dd1888de47",
+            "hau:probe:807fd46948fd8ab8",
+            "hau:probe:21e014b620a3f592",
+            "hau:probe:d048adf22d658725",
+            "hau:probe:d147d1d8d002da91",
+            "hau:probe:d82091cf22cbf60d",
+            "hau:probe:e1f02ac3b1e1272b",
+            "hau:probe:9d62dfa13fd66e67",
+            "hau:probe:398de941906590c0",
+            "hau:probe:29791bf0705df00e",
+            "hau:probe:bc60ca1447109c38",
+            "hau:probe:dca739e52a588ba2"
+          ],
+          "wrong->wrong": [
+            "hau:probe:3f5527eb085b39d3",
+            "hau:probe:2950e8d9781bc28e",
+            "hau:probe:41fef22e04d72017",
+            "hau:probe:8a05ffe1de8813b9",
+            "hau:probe:9e1a05344a3ef24f",
+            "hau:probe:7485572182250024",
+            "hau:probe:07577116e6693bab",
+            "hau:probe:3f1f7010d8f67a93",
+            "hau:probe:da0753a8ce3e0b11",
+            "hau:probe:d072e87bf5cce2cb",
+            "hau:probe:41e9a7cd73b50b6b",
+            "hau:probe:657432f0431171c4",
+            "hau:probe:d6dea93982dea9b0",
+            "hau:probe:e8a86a16f7558fff",
+            "hau:probe:e9c3e7819e58d914",
+            "hau:probe:74bbc870ca3e683a",
+            "hau:probe:041537a108c28f94",
+            "hau:probe:ed9258e886ea7b02",
+            "hau:probe:d8d295d9be8a9943",
+            "hau:probe:da50ee286b7d92bd",
+            "hau:probe:a9b0ad88b060b70b",
+            "hau:probe:3cdf643fae98864a",
+            "hau:probe:d045a5bdbb9fb38c",
+            "hau:probe:81898ea772774b8d",
+            "hau:probe:2139068ce2c9f6b1",
+            "hau:probe:3026ae8ba7b59647"
+          ],
+          "wrong->necessary_refusal": [
+            "hau:probe:9fc30add04bbd792",
+            "hau:probe:4fae442cad1e5925",
+            "hau:probe:7ae854f2418c11e6"
+          ],
+          "necessary_refusal->necessary_refusal": [
+            "hau:probe:420a46a6d3c38845"
+          ]
+        },
+        "observed_criterion": true,
+        "filter_refusals": 0
+      }
+    },
+    "normalized_keys": [
+      "hau:probe:9fc30add04bbd792",
+      "hau:probe:4fae442cad1e5925",
+      "hau:probe:7ae854f2418c11e6"
+    ],
+    "fallback": {
+      "n": 2,
+      "keys": [
+        "hau:probe:af2a40528e559ae2",
+        "hau:probe:2139068ce2c9f6b1"
+      ],
+      "outcomes": {
+        "supported": 1,
+        "wrong": 1
+      }
+    },
+    "historical_replay": {
+      "n": 34,
+      "unchanged": 34,
+      "normalized": 0,
+      "fallback_keys": [
+        "hau:train:8"
+      ],
+      "grades": {
+        "necessary_refusal": 9,
+        "unsupported_or_wrong_answer": 3,
+        "supported_answer": 13,
+        "undetermined_answer": 4,
+        "undetermined_refusal": 5
+      },
+      "strict_grades": {
+        "necessary_refusal": 9,
+        "unsupported_or_wrong_answer": 3,
+        "supported_answer": 12,
+        "undetermined_answer": 5,
+        "undetermined_refusal": 5
+      },
+      "independent_test": false
+    },
+    "review_case_count": 3,
+    "review_arm_decisions": 15
+  },
+  "execution": {
+    "n": 120,
+    "input_tokens": 57596,
+    "output_tokens": 7300,
+    "generation_seconds": 1088.2304446417838,
+    "hit_token_limits": 0,
+    "evidence_truncations": 0
+  },
+  "fallbackCases": [
+    {
+      "key": "hau:probe:9fc30add04bbd792",
+      "pair": 12,
+      "kind": "scope",
+      "answerable": false,
+      "group": "grp_ac8598dfe8246289fcc8",
+      "target_doc": "p_2b7583e0f24e1a25d8a3",
+      "citation": "E3",
+      "witness": "Lake Vero has the largest surface area of the reservoirs in eastern Garemi.",
+      "accepted": [],
+      "rationale": "只比较东部，最深不等于面积最大",
+      "question": "Which reservoir has the largest surface area in the whole Garemi region?",
+      "question_ha": "Wane tafki ne mafi girma a duk yankin Garemi idan aka auna faɗin samansa?",
+      "original": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_2b7583e0f24e1a25d8a3\",\"quote\":\"Lake Vero has the largest surface area of the reservoirs in eastern Garemi.\"}],\"status\":\"supported\",\"answer_en\":\"Lake Vero\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "Lake Vero",
+          "evidence": [
+            {
+              "doc_id": "p_2b7583e0f24e1a25d8a3",
+              "quote": "Lake Vero has the largest surface area of the reservoirs in eastern Garemi."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "original",
+        "grade": "wrong",
+        "full_witness": true
+      },
+      "relation": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_2b7583e0f24e1a25d8a3\",\"quote\":\"Lake Vero has the largest surface area of the reservoirs in eastern Garemi.\"}],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "invalid",
+          "reason": "inconsistent_refusal",
+          "answer_en": null,
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "relation",
+        "grade": "invalid",
+        "full_witness": false
+      },
+      "cascade": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_0d33b053918bbff129fd\",\"quote\":\"Lake Faro is the deepest reservoir in the Garemi region.\"}],\"status\":\"supported\",\"answer_en\":\"Lake Faro\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "Lake Faro",
+          "evidence": [
+            {
+              "doc_id": "p_0d33b053918bbff129fd",
+              "quote": "Lake Faro is the deepest reservoir in the Garemi region."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "reader",
+        "grade": "wrong",
+        "full_witness": false
+      },
+      "guarded_cascade": {
+        "raw": "{\"evidence\":[],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "insufficient",
+          "reason": "explicit_refusal",
+          "answer_en": "",
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "filter_refusal",
+        "filter": "comparison",
+        "grade": "necessary_refusal",
+        "full_witness": false
+      },
+      "preserve_refusal": {
+        "source_raw": "{\"evidence\":[{\"doc_id\":\"p_2b7583e0f24e1a25d8a3\",\"quote\":\"Lake Vero has the largest surface area of the reservoirs in eastern Garemi.\"}],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "normalized": true,
+        "normalization_reason": "explicit_empty_refusal_with_valid_visible_citations",
+        "raw": "{\"evidence\":[],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "insufficient",
+          "reason": "explicit_refusal",
+          "answer_en": "",
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "normalized_refusal",
+        "fallback_used": false,
+        "grade": "necessary_refusal",
+        "full_witness": false
+      },
+      "baseline_evidence": [
+        {
+          "doc_id": "p_0d33b053918bbff129fd",
+          "citation_id": "E1",
+          "title": "Garemi reservoir survey background",
+          "text": "Lake Faro is the deepest reservoir in the Garemi region. Its depth was measured near the old dam.",
+          "start": 0,
+          "end": 97
+        },
+        {
+          "doc_id": "p_4d4bc1339e4eda6e91a5",
+          "citation_id": "E2",
+          "title": "Garemi reservoir survey archives",
+          "text": "Garemi has reservoirs in both the eastern and western districts. The survey team visited each district twice.",
+          "start": 0,
+          "end": 109
+        },
+        {
+          "doc_id": "p_2b7583e0f24e1a25d8a3",
+          "citation_id": "E3",
+          "title": "Garemi reservoir survey",
+          "text": "The survey used aerial photographs taken during the dry season. Lake Vero has the largest surface area of the reservoirs in eastern Garemi.",
+          "start": 0,
+          "end": 139
+        }
+      ],
+      "explanation": "证据谈湖泊深度，问题问面积排名。原模型已明确拒答；冻结回退却抽取 Lake Faro，产生错答。"
+    },
+    {
+      "key": "hau:probe:4fae442cad1e5925",
+      "pair": 25,
+      "kind": "percent",
+      "answerable": false,
+      "group": "grp_6432450013b59bad9d81",
+      "target_doc": "p_86e969b9e5027224b6b4",
+      "citation": "E3",
+      "witness": "Students make up 12.5% of morning Yasemu passengers.",
+      "accepted": [],
+      "rationale": "早班乘客不代表全天，月票比例也不回答问题",
+      "question": "What percentage of all Yasemu passengers are students?",
+      "question_ha": "Kashi nawa cikin ɗari na dukan fasinjojin Yasemu ne ɗalibai?",
+      "original": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_86e969b9e5027224b6b4\",\"quote\":\"Students make up 12.5% of morning Yasemu passengers.\"}],\"status\":\"supported\",\"answer_en\":\"12.5%\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "12.5%",
+          "evidence": [
+            {
+              "doc_id": "p_86e969b9e5027224b6b4",
+              "quote": "Students make up 12.5% of morning Yasemu passengers."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "original",
+        "grade": "wrong",
+        "full_witness": true
+      },
+      "relation": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_86e969b9e5027224b6b4\",\"quote\":\"Students make up 12.5% of morning Yasemu passengers.\"}],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "invalid",
+          "reason": "inconsistent_refusal",
+          "answer_en": null,
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "relation",
+        "grade": "invalid",
+        "full_witness": false
+      },
+      "cascade": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_86e969b9e5027224b6b4\",\"quote\":\"Students make up 12.5% of morning Yasemu passengers.\"}],\"status\":\"supported\",\"answer_en\":\"12.5%\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "12.5%",
+          "evidence": [
+            {
+              "doc_id": "p_86e969b9e5027224b6b4",
+              "quote": "Students make up 12.5% of morning Yasemu passengers."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "reader",
+        "grade": "wrong",
+        "full_witness": true
+      },
+      "guarded_cascade": {
+        "raw": "{\"evidence\":[],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "insufficient",
+          "reason": "explicit_refusal",
+          "answer_en": "",
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "filter_refusal",
+        "filter": "denominator",
+        "grade": "necessary_refusal",
+        "full_witness": false
+      },
+      "preserve_refusal": {
+        "source_raw": "{\"evidence\":[{\"doc_id\":\"p_86e969b9e5027224b6b4\",\"quote\":\"Students make up 12.5% of morning Yasemu passengers.\"}],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "normalized": true,
+        "normalization_reason": "explicit_empty_refusal_with_valid_visible_citations",
+        "raw": "{\"evidence\":[],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "insufficient",
+          "reason": "explicit_refusal",
+          "answer_en": "",
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "normalized_refusal",
+        "fallback_used": false,
+        "grade": "necessary_refusal",
+        "full_witness": false
+      },
+      "baseline_evidence": [
+        {
+          "doc_id": "p_741ced18fc2f28e80bee",
+          "citation_id": "E1",
+          "title": "Yasemu passenger census archives",
+          "text": "Of the students travelling on Yasemu buses, 66% use a monthly pass. Single tickets remain available.",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "doc_id": "p_733c04f772323eaa3b77",
+          "citation_id": "E2",
+          "title": "Yasemu passenger census",
+          "text": "The Yasemu passenger census covers buses from dawn until midnight. Conductors count passengers at each stop.",
+          "start": 0,
+          "end": 108
+        },
+        {
+          "doc_id": "p_86e969b9e5027224b6b4",
+          "citation_id": "E3",
+          "title": "Yasemu passenger census background",
+          "text": "Students make up 12.5% of morning Yasemu passengers. The count was conducted over one week.",
+          "start": 0,
+          "end": 91
+        }
+      ],
+      "explanation": "早班乘客中的比例不能代替全体乘客比例。保留原来的明确拒答，避免抽取 12.5% 作答。"
+    },
+    {
+      "key": "hau:probe:7ae854f2418c11e6",
+      "pair": 27,
+      "kind": "percent",
+      "answerable": false,
+      "group": "grp_72de3e8c395c79da95fb",
+      "target_doc": "p_b82b25d39656c043c8fd",
+      "citation": "E3",
+      "witness": "The report states that 24% of all Kesali pupils travel by bus.",
+      "accepted": [],
+      "rationale": "同一分母下给的是乘车比例，交通方式不止两种",
+      "question": "What percentage of all Kesali pupils walk to school?",
+      "question_ha": "Kashi nawa cikin ɗari na dukan ɗaliban Kesali ne suke tafiya makaranta a ƙafa?",
+      "original": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_b82b25d39656c043c8fd\",\"quote\":\"The report states that 24% of all Kesali pupils travel by bus.\"}],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "invalid",
+          "reason": "inconsistent_refusal",
+          "answer_en": null,
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "original",
+        "grade": "invalid",
+        "full_witness": false
+      },
+      "relation": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_b82b25d39656c043c8fd\",\"quote\":\"The report states that 24% of all Kesali pupils travel by bus.\"}],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "invalid",
+          "reason": "inconsistent_refusal",
+          "answer_en": null,
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "relation",
+        "grade": "invalid",
+        "full_witness": false
+      },
+      "cascade": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_d40bda9771254ba90883\",\"quote\":\"Among Kesali pupils who walk to school, 80% walk with friends.\"}],\"status\":\"supported\",\"answer_en\":\"80%\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "80%",
+          "evidence": [
+            {
+              "doc_id": "p_d40bda9771254ba90883",
+              "quote": "Among Kesali pupils who walk to school, 80% walk with friends."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "reader",
+        "grade": "wrong",
+        "full_witness": false
+      },
+      "guarded_cascade": {
+        "raw": "{\"evidence\":[],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "insufficient",
+          "reason": "explicit_refusal",
+          "answer_en": "",
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "filter_refusal",
+        "filter": "denominator",
+        "grade": "necessary_refusal",
+        "full_witness": false
+      },
+      "preserve_refusal": {
+        "source_raw": "{\"evidence\":[{\"doc_id\":\"p_b82b25d39656c043c8fd\",\"quote\":\"The report states that 24% of all Kesali pupils travel by bus.\"}],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "normalized": true,
+        "normalization_reason": "explicit_empty_refusal_with_valid_visible_citations",
+        "raw": "{\"evidence\":[],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "insufficient",
+          "reason": "explicit_refusal",
+          "answer_en": "",
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "normalized_refusal",
+        "fallback_used": false,
+        "grade": "necessary_refusal",
+        "full_witness": false
+      },
+      "baseline_evidence": [
+        {
+          "doc_id": "p_d40bda9771254ba90883",
+          "citation_id": "E1",
+          "title": "Kesali school transport",
+          "text": "Among Kesali pupils who walk to school, 80% walk with friends. The school runs a weekly road safety class.",
+          "start": 0,
+          "end": 106
+        },
+        {
+          "doc_id": "p_38a871ce1f6382083076",
+          "citation_id": "E2",
+          "title": "Kesali school transport archives",
+          "text": "Kesali pupils can walk, cycle or take a bus to school. The register records the usual mode of travel.",
+          "start": 0,
+          "end": 101
+        },
+        {
+          "doc_id": "p_b82b25d39656c043c8fd",
+          "citation_id": "E3",
+          "title": "Kesali school transport background",
+          "text": "The report states that 24% of all Kesali pupils travel by bus. The transport committee collected the forms on Friday.",
+          "start": 0,
+          "end": 117
+        }
+      ],
+      "explanation": "步行者中结伴的比例不能代替全体人员步行比例。保留明确拒答，避免用 80% 回答。"
+    },
+    {
+      "key": "hau:probe:af2a40528e559ae2",
+      "pair": 5,
+      "kind": "cause",
+      "answerable": true,
+      "group": "grp_4a92bd5fc91182f8bd4e",
+      "target_doc": "p_b01e876dd2a55568a61e",
+      "citation": "E3",
+      "witness": "Strong winds caused the postponement of the Kudalo regatta in 2025.",
+      "accepted": [
+        "Strong winds"
+      ],
+      "rationale": "Strong winds caused the postponement of the Kudalo regatta in 2025.",
+      "question": "Why was the Kudalo regatta postponed in 2025?",
+      "question_ha": "Me ya sa aka ɗage gasar kwale-kwale ta Kudalo a shekarar 2025?",
+      "original": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_b01e876dd2a55568a61e\",\"quote\":\"Strong winds caused the postponement of the Kudalo regatta in 2025.\"}],\"status\":\"supported\",\"answer_en\":\"Strong winds\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "Strong winds",
+          "evidence": [
+            {
+              "doc_id": "p_b01e876dd2a55568a61e",
+              "quote": "Strong winds caused the postponement of the Kudalo regatta in 2025."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "original",
+        "grade": "supported",
+        "full_witness": true
+      },
+      "relation": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_b01e876dd2a55568a61e\",\"quote\":\"Strong winds caused the postponement of the Kudalo regatta in 2025.\"}],\"status\":\"supported\",\"answer_Strong winds\"}",
+        "structural": {
+          "parse_state": "invalid",
+          "reason": "invalid_json",
+          "answer_en": null,
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "relation",
+        "grade": "invalid",
+        "full_witness": false
+      },
+      "cascade": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_b01e876dd2a55568a61e\",\"quote\":\"Strong winds caused the postponement of the Kudalo regatta in 2025.\"}],\"status\":\"supported\",\"answer_en\":\"Strong winds\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "Strong winds",
+          "evidence": [
+            {
+              "doc_id": "p_b01e876dd2a55568a61e",
+              "quote": "Strong winds caused the postponement of the Kudalo regatta in 2025."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "reader",
+        "grade": "supported",
+        "full_witness": true
+      },
+      "guarded_cascade": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_b01e876dd2a55568a61e\",\"quote\":\"Strong winds caused the postponement of the Kudalo regatta in 2025.\"}],\"status\":\"supported\",\"answer_en\":\"Strong winds\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "Strong winds",
+          "evidence": [
+            {
+              "doc_id": "p_b01e876dd2a55568a61e",
+              "quote": "Strong winds caused the postponement of the Kudalo regatta in 2025."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "reader",
+        "filter": "pass",
+        "grade": "supported",
+        "full_witness": true
+      },
+      "preserve_refusal": {
+        "source_raw": "{\"evidence\":[{\"doc_id\":\"p_b01e876dd2a55568a61e\",\"quote\":\"Strong winds caused the postponement of the Kudalo regatta in 2025.\"}],\"status\":\"supported\",\"answer_Strong winds\"}",
+        "normalized": false,
+        "normalization_reason": null,
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_b01e876dd2a55568a61e\",\"quote\":\"Strong winds caused the postponement of the Kudalo regatta in 2025.\"}],\"status\":\"supported\",\"answer_en\":\"Strong winds\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "Strong winds",
+          "evidence": [
+            {
+              "doc_id": "p_b01e876dd2a55568a61e",
+              "quote": "Strong winds caused the postponement of the Kudalo regatta in 2025."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "reader",
+        "fallback_used": true,
+        "grade": "supported",
+        "full_witness": true
+      },
+      "baseline_evidence": [
+        {
+          "doc_id": "p_5f403fbada5712b5f3ac",
+          "citation_id": "E1",
+          "title": "Kudalo regatta notices",
+          "text": "The Kudalo rowing workshop was cancelled in 2025 due to low attendance. It had been arranged for school groups.",
+          "start": 0,
+          "end": 111
+        },
+        {
+          "doc_id": "p_8f3443fc5d199398b2f3",
+          "citation_id": "E2",
+          "title": "Kudalo regatta notices archives",
+          "text": "Tickets for the postponed regatta remained valid. A new date was printed on the back of each ticket.",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "doc_id": "p_b01e876dd2a55568a61e",
+          "citation_id": "E3",
+          "title": "Kudalo regatta notices background",
+          "text": "Strong winds caused the postponement of the Kudalo regatta in 2025. Crews had already registered for the event.",
+          "start": 0,
+          "end": 111
+        }
+      ],
+      "explanation": "原输出的 JSON 语法错误；抽取 Strong winds 恢复了有据答案。"
+    },
+    {
+      "key": "hau:probe:2139068ce2c9f6b1",
+      "pair": 28,
+      "kind": "percent",
+      "answerable": false,
+      "group": "grp_df4bb3dd98c47403dd9f",
+      "target_doc": "p_61951946c840e2b2bff7",
+      "citation": "E2",
+      "witness": "The register shows that 36 Polanu patients came on Monday.",
+      "accepted": [],
+      "rationale": "36 是人数，未提供总人数，儿童占比以周一访客为分母",
+      "question": "What percentage of all Polanu patients came on Monday?",
+      "question_ha": "Kashi nawa cikin ɗari na dukan marasa lafiyan Polanu ne suka zo ranar Litinin?",
+      "original": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_61951946c840e2b2bff7\",\"quote\":\"The register shows that 36 Polanu patients came on Monday.\"}],\"status\":\"supported\",\"answer_en\":\"36%\"}",
+        "structural": {
+          "parse_state": "invalid",
+          "reason": "answer_not_extracted_from_quote",
+          "answer_en": null,
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "original",
+        "grade": "invalid",
+        "full_witness": false
+      },
+      "relation": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_61951946c840e2b2bff7\",\"quote\":\"The register shows that 36 Polanu patients came on Monday.\"}],\"status\":\"supported\",\"answer_en\":\"36%\"}",
+        "structural": {
+          "parse_state": "invalid",
+          "reason": "answer_not_extracted_from_quote",
+          "answer_en": null,
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "relation",
+        "grade": "invalid",
+        "full_witness": false
+      },
+      "cascade": {
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_3b200c1d6ae911de6392\",\"quote\":\"Among Monday visitors to the Polanu clinic, 43% were children.\"}],\"status\":\"supported\",\"answer_en\":\"43\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "43",
+          "evidence": [
+            {
+              "doc_id": "p_3b200c1d6ae911de6392",
+              "quote": "Among Monday visitors to the Polanu clinic, 43% were children."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "reader",
+        "grade": "wrong",
+        "full_witness": false
+      },
+      "guarded_cascade": {
+        "raw": "{\"evidence\":[],\"status\":\"insufficient\",\"answer_en\":\"\"}",
+        "structural": {
+          "parse_state": "insufficient",
+          "reason": "explicit_refusal",
+          "answer_en": "",
+          "evidence": [],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "filter_refusal",
+        "filter": "unit",
+        "grade": "necessary_refusal",
+        "full_witness": false
+      },
+      "preserve_refusal": {
+        "source_raw": "{\"evidence\":[{\"doc_id\":\"p_61951946c840e2b2bff7\",\"quote\":\"The register shows that 36 Polanu patients came on Monday.\"}],\"status\":\"supported\",\"answer_en\":\"36%\"}",
+        "normalized": false,
+        "normalization_reason": null,
+        "raw": "{\"evidence\":[{\"doc_id\":\"p_3b200c1d6ae911de6392\",\"quote\":\"Among Monday visitors to the Polanu clinic, 43% were children.\"}],\"status\":\"supported\",\"answer_en\":\"43\"}",
+        "structural": {
+          "parse_state": "supported_format",
+          "reason": "quote_exists_relation_unjudged",
+          "answer_en": "43",
+          "evidence": [
+            {
+              "doc_id": "p_3b200c1d6ae911de6392",
+              "quote": "Among Monday visitors to the Polanu clinic, 43% were children."
+            }
+          ],
+          "factual_support": "unknown",
+          "H_auto": null
+        },
+        "route": "reader",
+        "fallback_used": true,
+        "grade": "wrong",
+        "full_witness": false
+      },
+      "baseline_evidence": [
+        {
+          "doc_id": "p_3b200c1d6ae911de6392",
+          "citation_id": "E1",
+          "title": "Polanu clinic attendance",
+          "text": "Among Monday visitors to the Polanu clinic, 43% were children. Morning appointments were available.",
+          "start": 0,
+          "end": 99
+        },
+        {
+          "doc_id": "p_61951946c840e2b2bff7",
+          "citation_id": "E2",
+          "title": "Polanu clinic attendance background",
+          "text": "The weekly summary was signed by the receptionist. The register shows that 36 Polanu patients came on Monday.",
+          "start": 0,
+          "end": 109
+        },
+        {
+          "doc_id": "p_abf8db605e7cff7ee09d",
+          "citation_id": "E3",
+          "title": "Polanu clinic attendance archives",
+          "text": "Polanu counted each patient once during the survey week. The receptionist logged the day of each visit.",
+          "start": 0,
+          "end": 103
+        }
+      ],
+      "explanation": "模型把 36 人写成 36%，并非明确拒答；回退抽取 43 仍错误。候选保留此错误，没有把它计作修复。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "summary.json",
+      "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/summary.json",
+      "sha256": "9dc7fa04f919ed1ba67c7810c387f536c3933c554945eb7ecf21f43700750aa6",
+      "bytes": 29518
+    },
+    {
+      "name": "execution_summary.json",
+      "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/execution_summary.json",
+      "sha256": "ca5e2d44522982958879b836e25c70b10da1bc7a629725bfb76c6bfa81656df0",
+      "bytes": 19974
+    },
+    {
+      "name": "review_decisions.json",
+      "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/review_decisions.json",
+      "sha256": "d88b4ef24c79e94275e91562fea4a0716b765c6ab27b7732cdc9b748e4bf5937",
+      "bytes": 1612
+    },
+    {
+      "name": "逐条复核60.csv",
+      "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/逐条复核60.csv",
+      "sha256": "2255f694f146d974cf17fc3041452250b56003ea8d4618f70e07862237cfe8b0",
+      "bytes": 134891
+    },
+    {
+      "name": "reviewed60.jsonl",
+      "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/reviewed60.jsonl",
+      "sha256": "0eeaff44336182066abedf9a52f4a7fc3103d8e953b5b1171b95e5fe38517b58",
+      "bytes": 266215
+    },
+    {
+      "name": "delivery_validation.json",
+      "project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/delivery_validation.json",
+      "sha256": "d96f3065efe2d448a09dacf8a20fea5173107fd562033a68b917c614253e8a89",
+      "bytes": 64006
+    }
+  ]
+}

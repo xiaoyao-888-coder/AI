@@ -1,0 +1,2 @@
+# Preserve exact bytes required by frozen SHA256 manifests.
+* -text

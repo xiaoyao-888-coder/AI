@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "mode": "offline_saved_output_replay",
+  "source_files_checked": 24,
+  "saved_generations": 120,
+  "contexts": 60,
+  "pairs": 30,
+  "historical_outputs_unchanged": 34,
+  "alias_review_cases": 3,
+  "alias_arm_decisions": 15,
+  "normalized_pairs": [
+    12,
+    25,
+    27
+  ],
+  "fallback_before": 5,
+  "fallback_after": 2,
+  "new_generation_calls": 0,
+  "new_training": false,
+  "H_auto": null,
+  "review_status": "codex_agent_provisional",
+  "independent_test": false,
+  "hausa_final_evaluated": false
+}

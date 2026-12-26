@@ -1,0 +1,20 @@
+{
+  "base": "http://127.0.0.1:8877",
+  "checks": [
+    "real backend health",
+    "reviewed aggregate and post-hoc candidate",
+    "frozen scores remain unchanged",
+    "three relation groups and denominators",
+    "case 12 evidence and exact raw refusal",
+    "expanded evidence accessibility",
+    "all six downloadable sources match SHA256",
+    "CSV download works",
+    "mobile and tablet overflow/accessibility",
+    "no real console, JS, HTTP errors",
+    "new diagnostics retry recovers"
+  ],
+  "errors": [],
+  "failures": [],
+  "at": "2026-12-26T01:28:52.607Z",
+  "browserPlugin": "Browser plugin not available; used installed Playwright"
+}

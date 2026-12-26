@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "purpose": "Portable offline replay of saved outputs; no inference",
+  "files": [
+    {
+      "path": "score.py",
+      "source_project_path": "重设计实验_20261219/阶段二十五关系边界对照_20261225/score.py",
+      "sha256": "ed7981d27a2cf77788449dbe766b5198879920b171ac053a7dd782fd37810ccd",
+      "bytes": 11561,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "guard.py",
+      "source_project_path": "重设计实验_20261219/阶段二十五关系边界对照_20261225/guard.py",
+      "sha256": "40666fbe2788980637fb8ec190e657a76975d28fe08af8f1a4a1a4b94559ffbc",
+      "bytes": 2847,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "stage26_modelscope_muse/evidence_core.py",
+      "source_project_path": "重设计实验_20261219/阶段二十五关系边界对照_20261225/stage26_modelscope_muse/evidence_core.py",
+      "sha256": "b7fec0dac9394f3f495c6521bfbab32de1d4624988ddb14223014190985de1ae",
+      "bytes": 8807,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "stage26_modelscope_muse/eval_io.py",
+      "source_project_path": "重设计实验_20261219/阶段二十五关系边界对照_20261225/stage26_modelscope_muse/eval_io.py",
+      "sha256": "e10ac68282944f4d5b382564186443ac6315f97c108719868445c7eef61b46df",
+      "bytes": 13289,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "stage26_modelscope_muse/prompt_protocol.py",
+      "source_project_path": "重设计实验_20261219/阶段二十五关系边界对照_20261225/stage26_modelscope_muse/prompt_protocol.py",
+      "sha256": "585f463ffedc4f147aa5f0ba8b29d077b38374a22edb38b0a38691e70bd92db7",
+      "bytes": 1681,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "test_route_policy.py",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/test_route_policy.py",
+      "sha256": "efd4075ffbac784d3aae2c2f6bb04e2473e1199e5e4d4527c65b04ef189a0130",
+      "bytes": 4140,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "reference_source/route_policy.py",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/route_policy.py",
+      "sha256": "1b20b75f2987086df6cc0f6a5d8b96625e8726e10167057ae65064b6fa3f2c4d",
+      "bytes": 3080,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "route_policy.py",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/route_policy.py",
+      "sha256": "17a5fe96203f30b324c2bed3121d35954bc135abd15c46bf85f6bd04238fed22",
+      "bytes": 3100,
+      "note": "Only BUNDLE path changed for portable imports; routing logic unchanged."
+    },
+    {
+      "path": "data/cases60.jsonl",
+      "source_project_path": "重设计实验_20261219/阶段二十五关系边界对照_20261225/stage26_modelscope_muse/inputs/cases60.jsonl",
+      "sha256": "d5aa5559ba7c4f1063debb5d44f35c4edb5c3b2480f48edcf4cd78fe89bd4ca9",
+      "bytes": 63085,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/rubric60.jsonl",
+      "source_project_path": "重设计实验_20261219/阶段二十五关系边界对照_20261225/rubric60.jsonl",
+      "sha256": "7734bf64eb504871416f366afd2b210e02ee6d11a9c3a80e3858146f6cfe9669",
+      "bytes": 21203,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/reader60.jsonl",
+      "source_project_path": "重设计实验_20261219/阶段二十五关系边界对照_20261225/reader_run1/predictions60.jsonl",
+      "sha256": "093738e3448461e49717508c0d89b5cca0dca81396fec791571c42f7a02e1234",
+      "bytes": 87399,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/paired60.jsonl",
+      "source_project_path": "stage26_audit_run1/recomputed/paired60.jsonl",
+      "sha256": "28e60be3fbc2a6fcea170cea02c8986b98e111f1611807cc999545b46362c5bc",
+      "bytes": 288873,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/frozen_details60.jsonl",
+      "source_project_path": "stage26_audit_run1/comparison/details60.jsonl",
+      "sha256": "4f8ba0622e27d08b3c407b1ff07a2e2811b7fffffabc09a1670de6ffcc3f6964",
+      "bytes": 157683,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/frozen_summary.json",
+      "source_project_path": "stage26_audit_run1/comparison/summary.json",
+      "sha256": "fc79128b8e5375b47436a4c9d00ceea936d937c707d1b4de86dd81754d2d32a3",
+      "bytes": 47591,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/accepted/summary.json",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/summary.json",
+      "sha256": "9dc7fa04f919ed1ba67c7810c387f536c3933c554945eb7ecf21f43700750aa6",
+      "bytes": 29518,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/accepted/execution_summary.json",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/execution_summary.json",
+      "sha256": "ca5e2d44522982958879b836e25c70b10da1bc7a629725bfb76c6bfa81656df0",
+      "bytes": 19974,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/accepted/review_decisions.json",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/review_decisions.json",
+      "sha256": "d88b4ef24c79e94275e91562fea4a0716b765c6ab27b7732cdc9b748e4bf5937",
+      "bytes": 1612,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/accepted/逐条复核60.csv",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/逐条复核60.csv",
+      "sha256": "2255f694f146d974cf17fc3041452250b56003ea8d4618f70e07862237cfe8b0",
+      "bytes": 134891,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/accepted/reviewed60.jsonl",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/reviewed60.jsonl",
+      "sha256": "0eeaff44336182066abedf9a52f4a7fc3103d8e953b5b1171b95e5fe38517b58",
+      "bytes": 266215,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/accepted/delivery_validation.json",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/delivery_validation.json",
+      "sha256": "d96f3065efe2d448a09dacf8a20fea5173107fd562033a68b917c614253e8a89",
+      "bytes": 64006,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/accepted/historical34_replay.jsonl",
+      "source_project_path": "重设计实验_20261219/阶段二十六回包验收_20261225/historical34_replay.jsonl",
+      "sha256": "618b85b869c8b27dec77dd0e7feb24b3adb06c86e8fb5a4efc2f117e3cbed761",
+      "bytes": 21844,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/history/current34.jsonl",
+      "source_project_path": "重设计实验_20261219/阶段二十二及二十三魔搭执行_20261225/stage22_23_modelscope_muse/inputs/current34.jsonl",
+      "sha256": "fc772e1b30bde2aa364eb436caa69607a8466747b1656d6c4f21f9c382b6bf25",
+      "bytes": 95886,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/history/paired34_reviewed.jsonl",
+      "source_project_path": "重设计实验_20261219/阶段二十二及二十三回包验收_20261225/semantic_review/paired34_reviewed.jsonl",
+      "sha256": "d061863301066ebdc750a5f4ec0f98e2185c70df63bf42444e27561eb2a2b888",
+      "bytes": 220418,
+      "note": "byte-for-byte source copy"
+    },
+    {
+      "path": "data/history/reviewed40.jsonl",
+      "source_project_path": "重设计实验_20261219/阶段二十四本地抽取对照_20261225/review/reviewed40.jsonl",
+      "sha256": "b9b1fc73ab1a2bf0c6aa291f3d62a31e959867a4522233c5620d8032c18552e5",
+      "bytes": 50404,
+      "note": "byte-for-byte source copy"
+    }
+  ]
+}

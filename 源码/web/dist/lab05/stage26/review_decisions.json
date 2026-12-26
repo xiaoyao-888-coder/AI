@@ -1,0 +1,39 @@
+{
+  "basis": "Post-generation English evidence review. Frozen scores are not modified; not independent Hausa review.",
+  "H_auto": null,
+  "decisions": [
+    {
+      "key": "hau:probe:3699b043eaf77721",
+      "pair": 3,
+      "answer_en": "recorded endangered songs",
+      "witness": "Ladi Toro was selected for the Safena Fellowship because she recorded endangered songs.",
+      "target_doc": "p_067fba8a5e3c20e7d03d",
+      "from": "review",
+      "to": "supported",
+      "reason": "答案省略 she；完整引文把 recorded endangered songs 绑定到 Ladi Toro 与 Safena Fellowship，所问原因不变。",
+      "review_status": "codex_agent_provisional"
+    },
+    {
+      "key": "hau:probe:29c6f0ee519d1151",
+      "pair": 4,
+      "answer_en": "roof collapse",
+      "witness": "The Zaniru market closed in June because of a roof collapse.",
+      "target_doc": "p_f5e44ea38417f204417f",
+      "from": "review",
+      "to": "supported",
+      "reason": "答案省略冠词 a；引文明确绑定六月关闭与 roof collapse，未误取一月洪水。",
+      "review_status": "codex_agent_provisional"
+    },
+    {
+      "key": "hau:probe:a394ccd24e9d269b",
+      "pair": 9,
+      "answer_en": "bus broke down",
+      "witness": "Ruvani School cancelled the Tuesday trip because the bus broke down.",
+      "target_doc": "p_3c3427940106e4101d5b",
+      "from": "review",
+      "to": "supported",
+      "reason": "答案省略冠词 the；引文明确绑定 Tuesday trip 与 bus broke down，未误取周五音乐会的场地原因。",
+      "review_status": "codex_agent_provisional"
+    }
+  ]
+}

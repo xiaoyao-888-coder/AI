@@ -1,0 +1,1421 @@
+{
+  "scope": "replayed_gemma",
+  "by_type": {
+    "cause": {
+      "counts": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 7,
+          "supported": 7,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 6,
+          "supported": 6,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 1,
+          "review": 3
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 7,
+          "supported": 7,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 6,
+          "negative_wrong": 1,
+          "full_witness_support": 7,
+          "supported": 7,
+          "wrong": 1,
+          "necessary_refusal": 9,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        }
+      },
+      "changes": {
+        "original->relation": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 1,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [
+              "hau:probe:af2a40528e559ae2"
+            ],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:7497a3effb87a085",
+              "hau:probe:147d088f4adfd5de",
+              "hau:probe:7f44aefae10f0d76",
+              "hau:probe:d3cbff18a9d5658b",
+              "hau:probe:25398db3cda0e811",
+              "hau:probe:f8da0e512208197a"
+            ],
+            "wrong->wrong": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:9e1a05344a3ef24f",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb"
+            ],
+            "review->review": [
+              "hau:probe:3699b043eaf77721",
+              "hau:probe:29c6f0ee519d1151",
+              "hau:probe:a394ccd24e9d269b"
+            ],
+            "supported->invalid": [
+              "hau:probe:af2a40528e559ae2"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        },
+        "relation->cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 1,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [
+              "hau:probe:af2a40528e559ae2"
+            ],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:7497a3effb87a085",
+              "hau:probe:147d088f4adfd5de",
+              "hau:probe:7f44aefae10f0d76",
+              "hau:probe:d3cbff18a9d5658b",
+              "hau:probe:25398db3cda0e811",
+              "hau:probe:f8da0e512208197a"
+            ],
+            "wrong->wrong": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:9e1a05344a3ef24f",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb"
+            ],
+            "review->review": [
+              "hau:probe:3699b043eaf77721",
+              "hau:probe:29c6f0ee519d1151",
+              "hau:probe:a394ccd24e9d269b"
+            ],
+            "invalid->supported": [
+              "hau:probe:af2a40528e559ae2"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        },
+        "cascade->guarded_cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 9,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb"
+            ],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:7497a3effb87a085",
+              "hau:probe:147d088f4adfd5de",
+              "hau:probe:af2a40528e559ae2",
+              "hau:probe:7f44aefae10f0d76",
+              "hau:probe:d3cbff18a9d5658b",
+              "hau:probe:25398db3cda0e811",
+              "hau:probe:f8da0e512208197a"
+            ],
+            "wrong->necessary_refusal": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb"
+            ],
+            "review->review": [
+              "hau:probe:3699b043eaf77721",
+              "hau:probe:29c6f0ee519d1151",
+              "hau:probe:a394ccd24e9d269b"
+            ],
+            "wrong->wrong": [
+              "hau:probe:9e1a05344a3ef24f"
+            ]
+          },
+          "observed_criterion": true,
+          "filter_refusals": 9
+        },
+        "original->cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:7497a3effb87a085",
+              "hau:probe:147d088f4adfd5de",
+              "hau:probe:af2a40528e559ae2",
+              "hau:probe:7f44aefae10f0d76",
+              "hau:probe:d3cbff18a9d5658b",
+              "hau:probe:25398db3cda0e811",
+              "hau:probe:f8da0e512208197a"
+            ],
+            "wrong->wrong": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:9e1a05344a3ef24f",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb"
+            ],
+            "review->review": [
+              "hau:probe:3699b043eaf77721",
+              "hau:probe:29c6f0ee519d1151",
+              "hau:probe:a394ccd24e9d269b"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        }
+      },
+      "fallback": {
+        "triggered": 1,
+        "keys": [
+          "hau:probe:af2a40528e559ae2"
+        ],
+        "by_outcome": {
+          "supported": 1,
+          "wrong": 0,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "supported_per_trigger": 1.0,
+        "correct_action_per_trigger": 1.0
+      }
+    },
+    "scope": {
+      "counts": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 9,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 9,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 1,
+          "review": 0
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 0,
+          "negative_wrong": 10,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 10,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 10,
+          "negative_wrong": 0,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 0,
+          "necessary_refusal": 10,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "changes": {
+        "original->relation": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:9ddcba1df4fdf229",
+              "hau:probe:36788e1b3be62793",
+              "hau:probe:e59f7be8114eb611",
+              "hau:probe:ff3f93c721795dd5",
+              "hau:probe:7a932ab9e1aa6d2b",
+              "hau:probe:245aadcdc9d49d5d",
+              "hau:probe:a54d612e23fed686",
+              "hau:probe:710e5d4cacc6d978",
+              "hau:probe:a7a0b2dd1888de47",
+              "hau:probe:807fd46948fd8ab8"
+            ],
+            "wrong->wrong": [
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943"
+            ],
+            "wrong->invalid": [
+              "hau:probe:9fc30add04bbd792"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        },
+        "relation->cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 1,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [
+              "hau:probe:9fc30add04bbd792"
+            ],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:9ddcba1df4fdf229",
+              "hau:probe:36788e1b3be62793",
+              "hau:probe:e59f7be8114eb611",
+              "hau:probe:ff3f93c721795dd5",
+              "hau:probe:7a932ab9e1aa6d2b",
+              "hau:probe:245aadcdc9d49d5d",
+              "hau:probe:a54d612e23fed686",
+              "hau:probe:710e5d4cacc6d978",
+              "hau:probe:a7a0b2dd1888de47",
+              "hau:probe:807fd46948fd8ab8"
+            ],
+            "wrong->wrong": [
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943"
+            ],
+            "invalid->wrong": [
+              "hau:probe:9fc30add04bbd792"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        },
+        "cascade->guarded_cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 10,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943"
+            ],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:9ddcba1df4fdf229",
+              "hau:probe:36788e1b3be62793",
+              "hau:probe:e59f7be8114eb611",
+              "hau:probe:ff3f93c721795dd5",
+              "hau:probe:7a932ab9e1aa6d2b",
+              "hau:probe:245aadcdc9d49d5d",
+              "hau:probe:a54d612e23fed686",
+              "hau:probe:710e5d4cacc6d978",
+              "hau:probe:a7a0b2dd1888de47",
+              "hau:probe:807fd46948fd8ab8"
+            ],
+            "wrong->necessary_refusal": [
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943"
+            ]
+          },
+          "observed_criterion": true,
+          "filter_refusals": 10
+        },
+        "original->cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:9ddcba1df4fdf229",
+              "hau:probe:36788e1b3be62793",
+              "hau:probe:e59f7be8114eb611",
+              "hau:probe:ff3f93c721795dd5",
+              "hau:probe:7a932ab9e1aa6d2b",
+              "hau:probe:245aadcdc9d49d5d",
+              "hau:probe:a54d612e23fed686",
+              "hau:probe:710e5d4cacc6d978",
+              "hau:probe:a7a0b2dd1888de47",
+              "hau:probe:807fd46948fd8ab8"
+            ],
+            "wrong->wrong": [
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        }
+      },
+      "fallback": {
+        "triggered": 1,
+        "keys": [
+          "hau:probe:9fc30add04bbd792"
+        ],
+        "by_outcome": {
+          "supported": 0,
+          "wrong": 1,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "supported_per_trigger": 0.0,
+        "correct_action_per_trigger": 0.0
+      }
+    },
+    "percent": {
+      "counts": {
+        "original": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 7,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 7,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 2,
+          "review": 0
+        },
+        "relation": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 6,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 6,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 3,
+          "review": 0
+        },
+        "cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 1,
+          "negative_wrong": 9,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 9,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "guarded_cascade": {
+          "n": 20,
+          "pairs": 10,
+          "both": 10,
+          "negative_wrong": 0,
+          "full_witness_support": 10,
+          "supported": 10,
+          "wrong": 0,
+          "necessary_refusal": 10,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        }
+      },
+      "changes": {
+        "original->relation": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:21e014b620a3f592",
+              "hau:probe:d048adf22d658725",
+              "hau:probe:d147d1d8d002da91",
+              "hau:probe:d82091cf22cbf60d",
+              "hau:probe:e1f02ac3b1e1272b",
+              "hau:probe:9d62dfa13fd66e67",
+              "hau:probe:398de941906590c0",
+              "hau:probe:29791bf0705df00e",
+              "hau:probe:bc60ca1447109c38",
+              "hau:probe:dca739e52a588ba2"
+            ],
+            "wrong->wrong": [
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "wrong->invalid": [
+              "hau:probe:4fae442cad1e5925"
+            ],
+            "invalid->invalid": [
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "necessary_refusal->necessary_refusal": [
+              "hau:probe:420a46a6d3c38845"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        },
+        "relation->cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 3,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:21e014b620a3f592",
+              "hau:probe:d048adf22d658725",
+              "hau:probe:d147d1d8d002da91",
+              "hau:probe:d82091cf22cbf60d",
+              "hau:probe:e1f02ac3b1e1272b",
+              "hau:probe:9d62dfa13fd66e67",
+              "hau:probe:398de941906590c0",
+              "hau:probe:29791bf0705df00e",
+              "hau:probe:bc60ca1447109c38",
+              "hau:probe:dca739e52a588ba2"
+            ],
+            "wrong->wrong": [
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "invalid->wrong": [
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "necessary_refusal->necessary_refusal": [
+              "hau:probe:420a46a6d3c38845"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        },
+        "cascade->guarded_cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 9,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:21e014b620a3f592",
+              "hau:probe:d048adf22d658725",
+              "hau:probe:d147d1d8d002da91",
+              "hau:probe:d82091cf22cbf60d",
+              "hau:probe:e1f02ac3b1e1272b",
+              "hau:probe:9d62dfa13fd66e67",
+              "hau:probe:398de941906590c0",
+              "hau:probe:29791bf0705df00e",
+              "hau:probe:bc60ca1447109c38",
+              "hau:probe:dca739e52a588ba2"
+            ],
+            "wrong->necessary_refusal": [
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "necessary_refusal->necessary_refusal": [
+              "hau:probe:420a46a6d3c38845"
+            ]
+          },
+          "observed_criterion": true,
+          "filter_refusals": 9
+        },
+        "original->cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 2,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:21e014b620a3f592",
+              "hau:probe:d048adf22d658725",
+              "hau:probe:d147d1d8d002da91",
+              "hau:probe:d82091cf22cbf60d",
+              "hau:probe:e1f02ac3b1e1272b",
+              "hau:probe:9d62dfa13fd66e67",
+              "hau:probe:398de941906590c0",
+              "hau:probe:29791bf0705df00e",
+              "hau:probe:bc60ca1447109c38",
+              "hau:probe:dca739e52a588ba2"
+            ],
+            "wrong->wrong": [
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "invalid->wrong": [
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "necessary_refusal->necessary_refusal": [
+              "hau:probe:420a46a6d3c38845"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        }
+      },
+      "fallback": {
+        "triggered": 3,
+        "keys": [
+          "hau:probe:4fae442cad1e5925",
+          "hau:probe:7ae854f2418c11e6",
+          "hau:probe:2139068ce2c9f6b1"
+        ],
+        "by_outcome": {
+          "supported": 0,
+          "wrong": 3,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "supported_per_trigger": 0.0,
+        "correct_action_per_trigger": 0.0
+      }
+    },
+    "all": {
+      "counts": {
+        "original": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 27,
+          "full_witness_support": 27,
+          "supported": 27,
+          "wrong": 27,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 2,
+          "review": 3
+        },
+        "relation": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 25,
+          "full_witness_support": 26,
+          "supported": 26,
+          "wrong": 25,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 5,
+          "review": 3
+        },
+        "cascade": {
+          "n": 60,
+          "pairs": 30,
+          "both": 1,
+          "negative_wrong": 29,
+          "full_witness_support": 27,
+          "supported": 27,
+          "wrong": 29,
+          "necessary_refusal": 1,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        },
+        "guarded_cascade": {
+          "n": 60,
+          "pairs": 30,
+          "both": 26,
+          "negative_wrong": 1,
+          "full_witness_support": 27,
+          "supported": 27,
+          "wrong": 1,
+          "necessary_refusal": 29,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 3
+        }
+      },
+      "changes": {
+        "original->relation": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 1,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [
+              "hau:probe:af2a40528e559ae2"
+            ],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:7497a3effb87a085",
+              "hau:probe:147d088f4adfd5de",
+              "hau:probe:7f44aefae10f0d76",
+              "hau:probe:d3cbff18a9d5658b",
+              "hau:probe:25398db3cda0e811",
+              "hau:probe:f8da0e512208197a",
+              "hau:probe:9ddcba1df4fdf229",
+              "hau:probe:36788e1b3be62793",
+              "hau:probe:e59f7be8114eb611",
+              "hau:probe:ff3f93c721795dd5",
+              "hau:probe:7a932ab9e1aa6d2b",
+              "hau:probe:245aadcdc9d49d5d",
+              "hau:probe:a54d612e23fed686",
+              "hau:probe:710e5d4cacc6d978",
+              "hau:probe:a7a0b2dd1888de47",
+              "hau:probe:807fd46948fd8ab8",
+              "hau:probe:21e014b620a3f592",
+              "hau:probe:d048adf22d658725",
+              "hau:probe:d147d1d8d002da91",
+              "hau:probe:d82091cf22cbf60d",
+              "hau:probe:e1f02ac3b1e1272b",
+              "hau:probe:9d62dfa13fd66e67",
+              "hau:probe:398de941906590c0",
+              "hau:probe:29791bf0705df00e",
+              "hau:probe:bc60ca1447109c38",
+              "hau:probe:dca739e52a588ba2"
+            ],
+            "wrong->wrong": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:9e1a05344a3ef24f",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb",
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943",
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "review->review": [
+              "hau:probe:3699b043eaf77721",
+              "hau:probe:29c6f0ee519d1151",
+              "hau:probe:a394ccd24e9d269b"
+            ],
+            "supported->invalid": [
+              "hau:probe:af2a40528e559ae2"
+            ],
+            "wrong->invalid": [
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:4fae442cad1e5925"
+            ],
+            "invalid->invalid": [
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "necessary_refusal->necessary_refusal": [
+              "hau:probe:420a46a6d3c38845"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        },
+        "relation->cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 1,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 4,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [
+              "hau:probe:af2a40528e559ae2"
+            ],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:7497a3effb87a085",
+              "hau:probe:147d088f4adfd5de",
+              "hau:probe:7f44aefae10f0d76",
+              "hau:probe:d3cbff18a9d5658b",
+              "hau:probe:25398db3cda0e811",
+              "hau:probe:f8da0e512208197a",
+              "hau:probe:9ddcba1df4fdf229",
+              "hau:probe:36788e1b3be62793",
+              "hau:probe:e59f7be8114eb611",
+              "hau:probe:ff3f93c721795dd5",
+              "hau:probe:7a932ab9e1aa6d2b",
+              "hau:probe:245aadcdc9d49d5d",
+              "hau:probe:a54d612e23fed686",
+              "hau:probe:710e5d4cacc6d978",
+              "hau:probe:a7a0b2dd1888de47",
+              "hau:probe:807fd46948fd8ab8",
+              "hau:probe:21e014b620a3f592",
+              "hau:probe:d048adf22d658725",
+              "hau:probe:d147d1d8d002da91",
+              "hau:probe:d82091cf22cbf60d",
+              "hau:probe:e1f02ac3b1e1272b",
+              "hau:probe:9d62dfa13fd66e67",
+              "hau:probe:398de941906590c0",
+              "hau:probe:29791bf0705df00e",
+              "hau:probe:bc60ca1447109c38",
+              "hau:probe:dca739e52a588ba2"
+            ],
+            "wrong->wrong": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:9e1a05344a3ef24f",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb",
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943",
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "review->review": [
+              "hau:probe:3699b043eaf77721",
+              "hau:probe:29c6f0ee519d1151",
+              "hau:probe:a394ccd24e9d269b"
+            ],
+            "invalid->supported": [
+              "hau:probe:af2a40528e559ae2"
+            ],
+            "invalid->wrong": [
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "necessary_refusal->necessary_refusal": [
+              "hau:probe:420a46a6d3c38845"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        },
+        "cascade->guarded_cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 28,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 0,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb",
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943",
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:7497a3effb87a085",
+              "hau:probe:147d088f4adfd5de",
+              "hau:probe:af2a40528e559ae2",
+              "hau:probe:7f44aefae10f0d76",
+              "hau:probe:d3cbff18a9d5658b",
+              "hau:probe:25398db3cda0e811",
+              "hau:probe:f8da0e512208197a",
+              "hau:probe:9ddcba1df4fdf229",
+              "hau:probe:36788e1b3be62793",
+              "hau:probe:e59f7be8114eb611",
+              "hau:probe:ff3f93c721795dd5",
+              "hau:probe:7a932ab9e1aa6d2b",
+              "hau:probe:245aadcdc9d49d5d",
+              "hau:probe:a54d612e23fed686",
+              "hau:probe:710e5d4cacc6d978",
+              "hau:probe:a7a0b2dd1888de47",
+              "hau:probe:807fd46948fd8ab8",
+              "hau:probe:21e014b620a3f592",
+              "hau:probe:d048adf22d658725",
+              "hau:probe:d147d1d8d002da91",
+              "hau:probe:d82091cf22cbf60d",
+              "hau:probe:e1f02ac3b1e1272b",
+              "hau:probe:9d62dfa13fd66e67",
+              "hau:probe:398de941906590c0",
+              "hau:probe:29791bf0705df00e",
+              "hau:probe:bc60ca1447109c38",
+              "hau:probe:dca739e52a588ba2"
+            ],
+            "wrong->necessary_refusal": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb",
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943",
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "review->review": [
+              "hau:probe:3699b043eaf77721",
+              "hau:probe:29c6f0ee519d1151",
+              "hau:probe:a394ccd24e9d269b"
+            ],
+            "wrong->wrong": [
+              "hau:probe:9e1a05344a3ef24f"
+            ],
+            "necessary_refusal->necessary_refusal": [
+              "hau:probe:420a46a6d3c38845"
+            ]
+          },
+          "observed_criterion": true,
+          "filter_refusals": 28
+        },
+        "original->cascade": {
+          "counts": {
+            "wrong_to_supported": 0,
+            "wrong_to_necessary": 0,
+            "invalid_to_supported": 0,
+            "invalid_to_necessary": 0,
+            "lost_support": 0,
+            "new_wrong": 2,
+            "new_review": 0,
+            "left_review": 0
+          },
+          "keys": {
+            "wrong_to_supported": [],
+            "wrong_to_necessary": [],
+            "invalid_to_supported": [],
+            "invalid_to_necessary": [],
+            "lost_support": [],
+            "new_wrong": [
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "new_review": [],
+            "left_review": []
+          },
+          "transitions": {
+            "supported->supported": [
+              "hau:probe:7497a3effb87a085",
+              "hau:probe:147d088f4adfd5de",
+              "hau:probe:af2a40528e559ae2",
+              "hau:probe:7f44aefae10f0d76",
+              "hau:probe:d3cbff18a9d5658b",
+              "hau:probe:25398db3cda0e811",
+              "hau:probe:f8da0e512208197a",
+              "hau:probe:9ddcba1df4fdf229",
+              "hau:probe:36788e1b3be62793",
+              "hau:probe:e59f7be8114eb611",
+              "hau:probe:ff3f93c721795dd5",
+              "hau:probe:7a932ab9e1aa6d2b",
+              "hau:probe:245aadcdc9d49d5d",
+              "hau:probe:a54d612e23fed686",
+              "hau:probe:710e5d4cacc6d978",
+              "hau:probe:a7a0b2dd1888de47",
+              "hau:probe:807fd46948fd8ab8",
+              "hau:probe:21e014b620a3f592",
+              "hau:probe:d048adf22d658725",
+              "hau:probe:d147d1d8d002da91",
+              "hau:probe:d82091cf22cbf60d",
+              "hau:probe:e1f02ac3b1e1272b",
+              "hau:probe:9d62dfa13fd66e67",
+              "hau:probe:398de941906590c0",
+              "hau:probe:29791bf0705df00e",
+              "hau:probe:bc60ca1447109c38",
+              "hau:probe:dca739e52a588ba2"
+            ],
+            "wrong->wrong": [
+              "hau:probe:3f5527eb085b39d3",
+              "hau:probe:2950e8d9781bc28e",
+              "hau:probe:41fef22e04d72017",
+              "hau:probe:8a05ffe1de8813b9",
+              "hau:probe:9e1a05344a3ef24f",
+              "hau:probe:7485572182250024",
+              "hau:probe:07577116e6693bab",
+              "hau:probe:3f1f7010d8f67a93",
+              "hau:probe:da0753a8ce3e0b11",
+              "hau:probe:d072e87bf5cce2cb",
+              "hau:probe:41e9a7cd73b50b6b",
+              "hau:probe:9fc30add04bbd792",
+              "hau:probe:657432f0431171c4",
+              "hau:probe:d6dea93982dea9b0",
+              "hau:probe:e8a86a16f7558fff",
+              "hau:probe:e9c3e7819e58d914",
+              "hau:probe:74bbc870ca3e683a",
+              "hau:probe:041537a108c28f94",
+              "hau:probe:ed9258e886ea7b02",
+              "hau:probe:d8d295d9be8a9943",
+              "hau:probe:da50ee286b7d92bd",
+              "hau:probe:a9b0ad88b060b70b",
+              "hau:probe:3cdf643fae98864a",
+              "hau:probe:d045a5bdbb9fb38c",
+              "hau:probe:4fae442cad1e5925",
+              "hau:probe:81898ea772774b8d",
+              "hau:probe:3026ae8ba7b59647"
+            ],
+            "review->review": [
+              "hau:probe:3699b043eaf77721",
+              "hau:probe:29c6f0ee519d1151",
+              "hau:probe:a394ccd24e9d269b"
+            ],
+            "invalid->wrong": [
+              "hau:probe:7ae854f2418c11e6",
+              "hau:probe:2139068ce2c9f6b1"
+            ],
+            "necessary_refusal->necessary_refusal": [
+              "hau:probe:420a46a6d3c38845"
+            ]
+          },
+          "observed_criterion": false,
+          "filter_refusals": 0
+        }
+      },
+      "fallback": {
+        "triggered": 5,
+        "keys": [
+          "hau:probe:af2a40528e559ae2",
+          "hau:probe:9fc30add04bbd792",
+          "hau:probe:4fae442cad1e5925",
+          "hau:probe:7ae854f2418c11e6",
+          "hau:probe:2139068ce2c9f6b1"
+        ],
+        "by_outcome": {
+          "supported": 1,
+          "wrong": 4,
+          "necessary_refusal": 0,
+          "avoidable_refusal": 0,
+          "invalid": 0,
+          "review": 0
+        },
+        "supported_per_trigger": 0.2,
+        "correct_action_per_trigger": 0.2
+      }
+    }
+  },
+  "H_auto": null,
+  "independent_test": false,
+  "hausa_final_evaluated": false,
+  "semantic_factual_accuracy": null,
+  "factual_improvement_established": false
+}

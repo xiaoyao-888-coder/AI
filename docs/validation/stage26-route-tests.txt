@@ -1,0 +1,18 @@
+
+[rtk] /!\ No hook installed — run `rtk init -g` for automatic token savings
+test_duplicate_keys_not_repaired (test_route_policy.RoutePolicyTests.test_duplicate_keys_not_repaired) ... ok
+test_explicit_cited_empty_refusal (test_route_policy.RoutePolicyTests.test_explicit_cited_empty_refusal) ... ok
+test_failed_execution_never_falls_back (test_route_policy.RoutePolicyTests.test_failed_execution_never_falls_back) ... ok
+test_insufficient_word_does_not_trigger (test_route_policy.RoutePolicyTests.test_insufficient_word_does_not_trigger) ... ok
+test_limits_and_truncated_evidence_block_normalization (test_route_policy.RoutePolicyTests.test_limits_and_truncated_evidence_block_normalization) ... ok
+test_nonempty_answer_is_conflict (test_route_policy.RoutePolicyTests.test_nonempty_answer_is_conflict) ... ok
+test_nonfinite_values_are_not_repaired (test_route_policy.RoutePolicyTests.test_nonfinite_values_are_not_repaired) ... ok
+test_regular_invalid_uses_saved_reader (test_route_policy.RoutePolicyTests.test_regular_invalid_uses_saved_reader) ... ok
+test_schema_and_order_not_relaxed (test_route_policy.RoutePolicyTests.test_schema_and_order_not_relaxed) ... ok
+test_unknown_duplicate_and_forged_citations (test_route_policy.RoutePolicyTests.test_unknown_duplicate_and_forged_citations) ... ok
+test_valid_outputs_unchanged (test_route_policy.RoutePolicyTests.test_valid_outputs_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.004s
+
+OK
